@@ -1,0 +1,15 @@
+<botcomponent schemaname="mspva_7a5dd9c5-7e91-4118-9427-39d7cc46e1a5">
+  <category>Testing</category>
+  <componenttype>19</componenttype>
+  <description>How do I request a copy of my employment contract?</description>
+  <iscustomizable>0</iscustomizable>
+  <name>How do I request a copy of my employment contract?</name>
+  <parentbotcomponentid>
+    <schemaname>mspva_0f418975-e7f0-48b8-8399-51a42cc81d55</schemaname>
+  </parentbotcomponentid>
+  <parentbotid>
+    <schemaname>cr879_agent5BK6RB</schemaname>
+  </parentbotid>
+  <statecode>0</statecode>
+  <statuscode>1</statuscode>
+</botcomponent>

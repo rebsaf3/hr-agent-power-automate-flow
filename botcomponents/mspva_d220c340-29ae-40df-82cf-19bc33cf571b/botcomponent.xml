@@ -1,0 +1,15 @@
+<botcomponent schemaname="mspva_d220c340-29ae-40df-82cf-19bc33cf571b">
+  <category>Testing</category>
+  <componenttype>19</componenttype>
+  <description>How do I reply to an employee asking about tuition assistance?</description>
+  <iscustomizable>0</iscustomizable>
+  <name>How do I reply to an employee asking about tuition assistance?</name>
+  <parentbotcomponentid>
+    <schemaname>mspva_704df035-5e68-476a-9fe9-ac144b86426e</schemaname>
+  </parentbotcomponentid>
+  <parentbotid>
+    <schemaname>cr879_agent5BK6RB</schemaname>
+  </parentbotid>
+  <statecode>0</statecode>
+  <statuscode>1</statuscode>
+</botcomponent>

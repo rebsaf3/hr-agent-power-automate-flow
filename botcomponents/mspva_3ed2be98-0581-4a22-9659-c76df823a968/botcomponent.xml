@@ -1,0 +1,15 @@
+<botcomponent schemaname="mspva_3ed2be98-0581-4a22-9659-c76df823a968">
+  <category>Testing</category>
+  <componenttype>19</componenttype>
+  <description>How do I report a workplace safety concern?</description>
+  <iscustomizable>0</iscustomizable>
+  <name>How do I report a workplace safety concern?</name>
+  <parentbotcomponentid>
+    <schemaname>mspva_0f418975-e7f0-48b8-8399-51a42cc81d55</schemaname>
+  </parentbotcomponentid>
+  <parentbotid>
+    <schemaname>cr879_agent5BK6RB</schemaname>
+  </parentbotid>
+  <statecode>0</statecode>
+  <statuscode>1</statuscode>
+</botcomponent>

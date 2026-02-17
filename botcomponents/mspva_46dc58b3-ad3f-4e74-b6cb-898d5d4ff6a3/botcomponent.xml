@@ -1,0 +1,15 @@
+<botcomponent schemaname="mspva_46dc58b3-ad3f-4e74-b6cb-898d5d4ff6a3">
+  <category>Testing</category>
+  <componenttype>19</componenttype>
+  <description>Can you help me respond to a request for information about paid time off accrual?</description>
+  <iscustomizable>0</iscustomizable>
+  <name>Can you help me respond to a request for information about paid time off accrual?</name>
+  <parentbotcomponentid>
+    <schemaname>mspva_704df035-5e68-476a-9fe9-ac144b86426e</schemaname>
+  </parentbotcomponentid>
+  <parentbotid>
+    <schemaname>cr879_agent5BK6RB</schemaname>
+  </parentbotid>
+  <statecode>0</statecode>
+  <statuscode>1</statuscode>
+</botcomponent>

@@ -1,0 +1,15 @@
+<botcomponent schemaname="mspva_f2d9cb0a-b1c2-4530-97d3-6fc88941e6a8">
+  <category>Testing</category>
+  <componenttype>19</componenttype>
+  <description>Who should I contact for questions about my pay stub?</description>
+  <iscustomizable>0</iscustomizable>
+  <name>Who should I contact for questions about my pay stub?</name>
+  <parentbotcomponentid>
+    <schemaname>mspva_0f418975-e7f0-48b8-8399-51a42cc81d55</schemaname>
+  </parentbotcomponentid>
+  <parentbotid>
+    <schemaname>cr879_agent5BK6RB</schemaname>
+  </parentbotid>
+  <statecode>0</statecode>
+  <statuscode>1</statuscode>
+</botcomponent>

@@ -1,0 +1,31 @@
+kind: TaskDialog
+inputs:
+  - kind: ManualTaskInput
+    propertyName: dataset
+    value: https://mckissock.sharepoint.com/sites/OneColibri
+
+  - kind: ManualTaskInput
+    propertyName: inferContentType
+    value: true
+
+  - kind: AutomaticTaskInput
+    propertyName: path
+    description: |-
+      /sites/OneColibri/SitePages/Page.aspx
+      /sites/OneColibri/Shared Documents/Folder/File.pdf
+      Do not provide sharing links containing :/ such as /.b:/ or /.f:/ and do not provide full URLs starting with https://. Output only the path string.
+
+modelDisplayName: HR Sharepoint – Fetch Approved Page Content by Path
+modelDescription: Fetches approved SharePoint page or file content using a server relative path for the selected Site Address. Use this only after a glossary row provides a pointer to an approved resource and the pointer has been confirmed as a server relative path that starts with /sites/. If the glossary pointer is a full URL or a sharing link containing :/ such as /.b:/ or /.f:/, first call HR Sharepoint, Fetch File Properties to obtain a server relative path, then call this tool. Return only the content needed to draft the reply. Do not infer policy.
+outputs:
+  - propertyName: Response
+
+action:
+  kind: InvokeConnectorTaskAction
+  connectionReference: cr879_agent5BK6RB.shared_sharepointonline.82a74eceac0f4196967bea9441578b5d
+  connectionProperties:
+    mode: Invoker
+
+  operationId: GetFileContentByPath
+
+outputMode: All

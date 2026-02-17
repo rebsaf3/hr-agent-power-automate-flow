@@ -1,0 +1,15 @@
+<botcomponent schemaname="mspva_66737dee-7c36-4a3f-b0b6-e7a599eda4a6">
+  <category>Testing</category>
+  <componenttype>19</componenttype>
+  <description>Can you tell me how much vacation time I have left?</description>
+  <iscustomizable>0</iscustomizable>
+  <name>Can you tell me how much vacation time I have left?</name>
+  <parentbotcomponentid>
+    <schemaname>mspva_0f418975-e7f0-48b8-8399-51a42cc81d55</schemaname>
+  </parentbotcomponentid>
+  <parentbotid>
+    <schemaname>cr879_agent5BK6RB</schemaname>
+  </parentbotid>
+  <statecode>0</statecode>
+  <statuscode>1</statuscode>
+</botcomponent>

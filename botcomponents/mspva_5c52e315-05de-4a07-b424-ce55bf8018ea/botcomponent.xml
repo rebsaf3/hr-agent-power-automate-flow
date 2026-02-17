@@ -1,0 +1,15 @@
+<botcomponent schemaname="mspva_5c52e315-05de-4a07-b424-ce55bf8018ea">
+  <category>Testing</category>
+  <componenttype>19</componenttype>
+  <description>How do I reply to a request for information about annual performance review timelines?</description>
+  <iscustomizable>0</iscustomizable>
+  <name>How do I reply to a request for information about annual performance review timelines?</name>
+  <parentbotcomponentid>
+    <schemaname>mspva_704df035-5e68-476a-9fe9-ac144b86426e</schemaname>
+  </parentbotcomponentid>
+  <parentbotid>
+    <schemaname>cr879_agent5BK6RB</schemaname>
+  </parentbotid>
+  <statecode>0</statecode>
+  <statuscode>1</statuscode>
+</botcomponent>

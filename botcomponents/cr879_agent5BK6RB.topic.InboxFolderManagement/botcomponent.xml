@@ -1,0 +1,11 @@
+<botcomponent schemaname="cr879_agent5BK6RB.topic.InboxFolderManagement">
+  <componenttype>9</componenttype>
+  <description>glossary match and outputs one Folder value. Defaults to INBOX if no match.</description>
+  <iscustomizable>0</iscustomizable>
+  <name>Inbox Folder Management</name>
+  <parentbotid>
+    <schemaname>cr879_agent5BK6RB</schemaname>
+  </parentbotid>
+  <statecode>0</statecode>
+  <statuscode>1</statuscode>
+</botcomponent>

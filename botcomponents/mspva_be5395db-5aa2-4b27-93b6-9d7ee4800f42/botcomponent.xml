@@ -1,0 +1,15 @@
+<botcomponent schemaname="mspva_be5395db-5aa2-4b27-93b6-9d7ee4800f42">
+  <category>Testing</category>
+  <componenttype>19</componenttype>
+  <description>How do I respond to an email about requesting a job reference letter?</description>
+  <iscustomizable>0</iscustomizable>
+  <name>How do I respond to an email about requesting a job reference letter?</name>
+  <parentbotcomponentid>
+    <schemaname>mspva_704df035-5e68-476a-9fe9-ac144b86426e</schemaname>
+  </parentbotcomponentid>
+  <parentbotid>
+    <schemaname>cr879_agent5BK6RB</schemaname>
+  </parentbotid>
+  <statecode>0</statecode>
+  <statuscode>1</statuscode>
+</botcomponent>

@@ -1,0 +1,15 @@
+<botcomponent schemaname="mspva_8907826f-8b7b-4d1a-a84f-dfa89245ed03">
+  <category>Testing</category>
+  <componenttype>19</componenttype>
+  <description>How do I apply for an internal job posting?</description>
+  <iscustomizable>0</iscustomizable>
+  <name>How do I apply for an internal job posting?</name>
+  <parentbotcomponentid>
+    <schemaname>mspva_1fe0c45b-d77f-4894-a7ec-4e284cb8611d</schemaname>
+  </parentbotcomponentid>
+  <parentbotid>
+    <schemaname>cr879_agent5BK6RB</schemaname>
+  </parentbotid>
+  <statecode>0</statecode>
+  <statuscode>1</statuscode>
+</botcomponent>

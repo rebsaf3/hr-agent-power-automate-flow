@@ -1,0 +1,11 @@
+<botcomponent schemaname="cr879_agent5BK6RB.topic.CategoryAssignment">
+  <componenttype>9</componenttype>
+  <description>Assigns Category and SubCategory using AskHR_Glossary. Uses subject and bodyPreview to find the best glossary match and outputs Category and SubCategory. Defaults to NONE if no match. SubCategory must not equal Category.</description>
+  <iscustomizable>0</iscustomizable>
+  <name>Inbox Category Assignment</name>
+  <parentbotid>
+    <schemaname>cr879_agent5BK6RB</schemaname>
+  </parentbotid>
+  <statecode>0</statecode>
+  <statuscode>1</statuscode>
+</botcomponent>

@@ -1,0 +1,15 @@
+<botcomponent schemaname="mspva_f8c1b2eb-d962-47ed-9a7a-56ac32489c0a">
+  <category>Testing</category>
+  <componenttype>19</componenttype>
+  <description>Can you help me with the process for updating my dependent information?</description>
+  <iscustomizable>0</iscustomizable>
+  <name>Can you help me with the process for updating my dependent information?</name>
+  <parentbotcomponentid>
+    <schemaname>mspva_1fe0c45b-d77f-4894-a7ec-4e284cb8611d</schemaname>
+  </parentbotcomponentid>
+  <parentbotid>
+    <schemaname>cr879_agent5BK6RB</schemaname>
+  </parentbotid>
+  <statecode>0</statecode>
+  <statuscode>1</statuscode>
+</botcomponent>

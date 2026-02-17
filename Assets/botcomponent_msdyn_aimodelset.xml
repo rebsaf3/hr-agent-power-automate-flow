@@ -1,0 +1,8 @@
+<botcomponent_msdyn_aimodelset>
+  <botcomponent_msdyn_aimodel botcomponentid.schemaname="cr879_agent5BK6RB.action.AskHR-DraftReplyBody" msdyn_aimodelid.msdyn_aimodelid="f55d0b5c-51a5-438e-93ce-46b6d0f884a3">
+    <iscustomizable>1</iscustomizable>
+  </botcomponent_msdyn_aimodel>
+  <botcomponent_msdyn_aimodel botcomponentid.schemaname="cr879_agent5BK6RB.action.HREmailReviewAndAnalysis" msdyn_aimodelid.msdyn_aimodelid="45332cdb-0610-47ab-8156-51e004cf6c8d">
+    <iscustomizable>1</iscustomizable>
+  </botcomponent_msdyn_aimodel>
+</botcomponent_msdyn_aimodelset>

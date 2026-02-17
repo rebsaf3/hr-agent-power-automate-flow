@@ -1,0 +1,48 @@
+kind: AdaptiveDialog
+modelDescription: "Build FilterQuery from subject and bodyPreview. Query AskHR_Glossary using Title and field_6 with startswith and substringof. Select one best row. Output exactly one line Folder: <value>. If no match or Folder blank, output Folder: INBOX. Output only that one line."
+beginDialog:
+  kind: OnRecognizedIntent
+  id: main
+  intent: {}
+  actions:
+    - kind: SearchAndSummarizeContent
+      id: hL52uH
+      userInput: =System.Activity.Text
+      moderationLevel: Medium
+      additionalInstructions: |-
+        You are generating an OData $filter string to query the AskHR_Glossary SharePoint list for folder routing. Input is an email payload that may be JSON. Extract keywords only from subject and bodyPreview.
+        Keyword rules
+        Create 2 to 5 keywords max.
+        Keyword 1 must be the strongest anchor term from the payload, prefer a system name or HR process term present in the text.
+        Keyword 4 and 5 are optional short supporting terms present in the text.
+        Do not include names, signatures, phone numbers, ticket numbers, dates, or random fragments.
+        Do not invent concepts not present in the payload.
+        Keywords must be one to three words.
+        Lowercase the keywords.
+        Escape any single quote inside a keyword by replacing ' with ''.
+        Filter rules
+        Output one line containing only an OData $filter expression.
+        Use only these fields in the filter: Title and field_6. Do not use field_4.
+        Use only startswith() and substringof() plus or and parentheses.
+        For each keyword ki create exactly this group:
+        (startswith(Title,'ki') or startswith(field_6,'ki') or substringof('ki',Title) or substringof('ki',field_6))
+        Join all keyword groups with or.
+        Output must not include quotes around the whole filter.
+        Output must not include markdown or commentary.
+      fileSearchDataSource:
+        searchFilesMode:
+          kind: DoNotSearchFiles
+
+      knowledgeSources:
+        kind: SearchSpecificKnowledgeSources
+        knowledgeSources:
+          - cr879_agent5BK6RB.topic.AskHR_Glossary_ymUbRgYqLCeZnMPZG0n75
+
+      applyModelKnowledgeSetting: false
+      responseCaptureType: FullResponse
+
+    - kind: EndDialog
+      id: 2JBHyI
+
+inputType: {}
+outputType: {}

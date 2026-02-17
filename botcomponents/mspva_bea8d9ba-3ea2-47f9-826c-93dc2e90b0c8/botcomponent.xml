@@ -1,0 +1,15 @@
+<botcomponent schemaname="mspva_bea8d9ba-3ea2-47f9-826c-93dc2e90b0c8">
+  <category>Testing</category>
+  <componenttype>19</componenttype>
+  <description>How do I respond to an inquiry about the company’s policy on personal device usage?</description>
+  <iscustomizable>0</iscustomizable>
+  <name>How do I respond to an inquiry about the company’s policy on personal device usage?</name>
+  <parentbotcomponentid>
+    <schemaname>mspva_d9354fec-7989-4ddc-9579-84ea9345a0c8</schemaname>
+  </parentbotcomponentid>
+  <parentbotid>
+    <schemaname>cr879_agent5BK6RB</schemaname>
+  </parentbotid>
+  <statecode>0</statecode>
+  <statuscode>1</statuscode>
+</botcomponent>

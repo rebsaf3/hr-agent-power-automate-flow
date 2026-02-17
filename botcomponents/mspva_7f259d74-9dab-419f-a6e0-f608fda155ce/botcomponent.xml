@@ -1,0 +1,15 @@
+<botcomponent schemaname="mspva_7f259d74-9dab-419f-a6e0-f608fda155ce">
+  <category>Testing</category>
+  <componenttype>19</componenttype>
+  <description>An employee is asking about the process for submitting a workplace complaint. How should I reply?</description>
+  <iscustomizable>0</iscustomizable>
+  <name>An employee is asking about the process for submitting a workplace complaint. How should I reply?</name>
+  <parentbotcomponentid>
+    <schemaname>mspva_d9354fec-7989-4ddc-9579-84ea9345a0c8</schemaname>
+  </parentbotcomponentid>
+  <parentbotid>
+    <schemaname>cr879_agent5BK6RB</schemaname>
+  </parentbotid>
+  <statecode>0</statecode>
+  <statuscode>1</statuscode>
+</botcomponent>

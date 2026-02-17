@@ -1,0 +1,15 @@
+<botcomponent schemaname="mspva_3ad304fb-3c94-4d98-8e25-4c3892e81eb4">
+  <category>Testing</category>
+  <componenttype>19</componenttype>
+  <description>How do I submit a request for professional development training?</description>
+  <iscustomizable>0</iscustomizable>
+  <name>How do I submit a request for professional development training?</name>
+  <parentbotcomponentid>
+    <schemaname>mspva_0f418975-e7f0-48b8-8399-51a42cc81d55</schemaname>
+  </parentbotcomponentid>
+  <parentbotid>
+    <schemaname>cr879_agent5BK6RB</schemaname>
+  </parentbotid>
+  <statecode>0</statecode>
+  <statuscode>1</statuscode>
+</botcomponent>

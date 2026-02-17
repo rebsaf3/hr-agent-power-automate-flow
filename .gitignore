@@ -1,0 +1,8 @@
+# Ignore local and transient files
+
+*.log
+*.tmp
+*.bak
+Thumbs.db
+.DS_Store
+.vscode/

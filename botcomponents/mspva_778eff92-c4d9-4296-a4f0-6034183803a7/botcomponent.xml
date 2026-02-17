@@ -1,0 +1,15 @@
+<botcomponent schemaname="mspva_778eff92-c4d9-4296-a4f0-6034183803a7">
+  <category>Testing</category>
+  <componenttype>19</componenttype>
+  <description>What information should I provide to someone asking about the company’s travel policy?</description>
+  <iscustomizable>0</iscustomizable>
+  <name>What information should I provide to someone asking about the company’s travel policy?</name>
+  <parentbotcomponentid>
+    <schemaname>mspva_d9354fec-7989-4ddc-9579-84ea9345a0c8</schemaname>
+  </parentbotcomponentid>
+  <parentbotid>
+    <schemaname>cr879_agent5BK6RB</schemaname>
+  </parentbotid>
+  <statecode>0</statecode>
+  <statuscode>1</statuscode>
+</botcomponent>

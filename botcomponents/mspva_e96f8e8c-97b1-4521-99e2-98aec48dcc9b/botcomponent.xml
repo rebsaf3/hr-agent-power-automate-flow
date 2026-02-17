@@ -1,0 +1,15 @@
+<botcomponent schemaname="mspva_e96f8e8c-97b1-4521-99e2-98aec48dcc9b">
+  <category>Testing</category>
+  <componenttype>19</componenttype>
+  <description>Is there a way to check my current job title and department?</description>
+  <iscustomizable>0</iscustomizable>
+  <name>Is there a way to check my current job title and department?</name>
+  <parentbotcomponentid>
+    <schemaname>mspva_1fe0c45b-d77f-4894-a7ec-4e284cb8611d</schemaname>
+  </parentbotcomponentid>
+  <parentbotid>
+    <schemaname>cr879_agent5BK6RB</schemaname>
+  </parentbotid>
+  <statecode>0</statecode>
+  <statuscode>1</statuscode>
+</botcomponent>

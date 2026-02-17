@@ -1,0 +1,15 @@
+<botcomponent schemaname="mspva_2e45a414-2769-467b-9c51-3389eeaf0339">
+  <category>Testing</category>
+  <componenttype>19</componenttype>
+  <description>Can you help me draft a reply to an inquiry about maternity leave eligibility?</description>
+  <iscustomizable>0</iscustomizable>
+  <name>Can you help me draft a reply to an inquiry about maternity leave eligibility?</name>
+  <parentbotcomponentid>
+    <schemaname>mspva_d9354fec-7989-4ddc-9579-84ea9345a0c8</schemaname>
+  </parentbotcomponentid>
+  <parentbotid>
+    <schemaname>cr879_agent5BK6RB</schemaname>
+  </parentbotid>
+  <statecode>0</statecode>
+  <statuscode>1</statuscode>
+</botcomponent>

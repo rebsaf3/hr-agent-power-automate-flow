@@ -1,0 +1,15 @@
+<botcomponent schemaname="mspva_8637f396-8d2a-4383-8b42-48a9a1c5bd6a">
+  <category>Testing</category>
+  <componenttype>19</componenttype>
+  <description>I received an email about how to update contact information in the HR system. What should I say?</description>
+  <iscustomizable>0</iscustomizable>
+  <name>I received an email about how to update contact information in the HR system. What should I say?</name>
+  <parentbotcomponentid>
+    <schemaname>mspva_d9354fec-7989-4ddc-9579-84ea9345a0c8</schemaname>
+  </parentbotcomponentid>
+  <parentbotid>
+    <schemaname>cr879_agent5BK6RB</schemaname>
+  </parentbotid>
+  <statecode>0</statecode>
+  <statuscode>1</statuscode>
+</botcomponent>

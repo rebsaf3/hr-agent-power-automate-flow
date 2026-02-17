@@ -1,0 +1,15 @@
+<botcomponent schemaname="mspva_b0cdea82-7c9f-41cc-ab49-28527f127706">
+  <category>Testing</category>
+  <componenttype>19</componenttype>
+  <description>What steps should I take to request a job transfer within the company?</description>
+  <iscustomizable>0</iscustomizable>
+  <name>What steps should I take to request a job transfer within the company?</name>
+  <parentbotcomponentid>
+    <schemaname>mspva_0f418975-e7f0-48b8-8399-51a42cc81d55</schemaname>
+  </parentbotcomponentid>
+  <parentbotid>
+    <schemaname>cr879_agent5BK6RB</schemaname>
+  </parentbotid>
+  <statecode>0</statecode>
+  <statuscode>1</statuscode>
+</botcomponent>

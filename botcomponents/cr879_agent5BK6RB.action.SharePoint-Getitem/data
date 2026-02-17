@@ -1,0 +1,774 @@
+kind: TaskDialog
+inputs:
+  - kind: ManualTaskInput
+    propertyName: dataset
+    value: https://mckissock.sharepoint.com/sites/SaaSOperations
+
+  - kind: ManualTaskInput
+    propertyName: table
+    value: 09bfc9c9-3404-44d3-bc0f-809d4a4c06e6
+
+  - kind: AutomaticTaskInput
+    propertyName: id
+    name: GlossaryItemId
+    description: The numeric ID of the glossary row to retrieve.
+
+modelDisplayName: AskHR Glossary Get Row
+modelDescription: Retrieves a single AskHR_Glossary row by ID for routing and pointer confirmation only. Use this only when you already have the row ID and need the full routing and pointer fields. It does not answer policy. EscalationValue must be treated as plain text.
+outputs:
+  - propertyName: "{ApprovalStatus}"
+    name: Approval status
+    description: Approval status of the list item.
+
+  - propertyName: "{ContentType}"
+    name: Content type
+    description: Name of the Content type of the item.
+
+  - propertyName: "{FilenameWithExtension}"
+    name: File name with extension
+    description: For libraries, returns file name including extension. For lists, returns the title property.
+
+  - propertyName: "{FullPath}"
+    name: Full Path
+    description: Full path of an item or a folder or a file
+
+  - propertyName: "{Identifier}"
+    name: Identifier
+    description: Value that can be used in file related actions for selecting a file.
+
+  - propertyName: "{IsFolder}"
+    name: IsFolder
+    description: True when the item is a folder, false otherwise.
+
+  - propertyName: "{Link}"
+    name: Link to item
+    description: Link that can be used to get to the file or list item. Only people with permissions to the item will be able to open the link.
+
+  - propertyName: "{ModerationComment}"
+    name: Comments associated with the content approval of this list item
+    description: The comments associated with moderation of the list item.
+
+  - propertyName: "{ModerationStatus}"
+    name: Content approval status
+    description: "The content approval status. It can be one of the following: Draft, Pending, Approved, or Rejected"
+
+  - propertyName: "{Name}"
+    name: Name
+    description: File name of the item in document libraries, display name of the item in lists.
+
+  - propertyName: "{Path}"
+    name: Folder path
+    description: Path to the folder the item is in, relative to the site address.
+
+  - propertyName: "{Thumbnail}"
+    name: Thumbnail
+    description: URL to the thumbnails of the item in 3 different sizes, if available.
+
+  - propertyName: "{TriggerWindowEndToken}"
+    name: Trigger Window End Token
+    description: A token expressing the time of the current flow check. Use this if you want to check if one or more columns were modified since the last flow check.
+
+  - propertyName: "{TriggerWindowStartToken}"
+    name: Trigger Window Start Token
+    description: A token expressing the time of the last flow check. Use this if you want to check if one or more columns were modified since the last flow check.
+
+  - propertyName: "{VersionNumber}"
+    name: Version number
+    description: The version number of the file or the list item.
+
+  - propertyName: Author
+    name: Created By
+    description: The user who created this item.
+
+  - propertyName: ComplianceAssetId
+    name: Compliance Asset Id
+
+  - propertyName: Created
+    name: Created
+    description: When this item was created.
+
+  - propertyName: Editor
+    name: Modified By
+    description: The user who last changed this item.
+
+  - propertyName: field_1
+    name: NormalizedKey
+
+  - propertyName: field_10
+    name: ResourceLink
+
+  - propertyName: field_11
+    name: Escalation
+
+  - propertyName: field_12
+    name: EscalationAction
+
+  - propertyName: field_13
+    name: Folder
+
+  - propertyName: field_14
+    name: Email Address for Escalations
+
+  - propertyName: field_15
+    name: Category
+
+  - propertyName: field_16
+    name: Sub-Category
+
+  - propertyName: field_17
+    name: EvidenceSource
+
+  - propertyName: field_19
+    name: AgentResponseMode
+
+  - propertyName: field_2
+    name: Term Type
+
+  - propertyName: field_20
+    name: AgentRoutingTags
+
+  - propertyName: field_21
+    name: IsSensitive
+
+  - propertyName: field_22
+    name: DoNotAutoAnswer
+
+  - propertyName: field_3
+    name: Domain
+
+  - propertyName: field_4
+    name: Definition
+
+  - propertyName: field_5
+    name: PreferredUsage
+
+  - propertyName: field_6
+    name: Synonyms
+
+  - propertyName: field_7
+    name: Resource Link
+
+  - propertyName: field_8
+    name: Notes
+
+  - propertyName: field_9
+    name: OwnerUPN
+
+  - propertyName: ID
+    name: ID
+    description: List item id. Use this value for specifying the item to act on in other list related actions.
+
+  - propertyName: Modified
+    name: Modified
+    description: When this item was last changed.
+
+  - propertyName: OData__ApprovalAssignedTo
+    name: Approvers
+
+  - propertyName: OData__ApprovalRespondedBy
+    name: Responses
+
+  - propertyName: OData__ApprovalSentBy
+    name: Approval Creator
+
+  - propertyName: OData__ColorTag
+    name: Color Tag
+
+  - propertyName: OData__x0024_Resources_x003a_core_x002
+    name: Sign-off status
+
+  - propertyName: Team
+    name: Team
+
+  - propertyName: Title
+    name: Title
+
+action:
+  kind: InvokeConnectorTaskAction
+  connectionReference: cr879_agent5BK6RB.shared_sharepointonline.82a74eceac0f4196967bea9441578b5d
+  connectionProperties:
+    mode: Invoker
+
+  operationId: GetItem
+  dynamicOutputSchema:
+    kind: Record
+    properties:
+      "{ApprovalStatus}":
+        displayName: Approval status
+        description: Approval status of the list item.
+        order: 48
+        type:
+          kind: Record
+          properties:
+            Label:
+              displayName: Label
+              order: 1
+              type: String
+
+            Value:
+              displayName: Value
+              order: 0
+              type: Number
+
+      "{ContentType}":
+        displayName: Content type
+        description: Name of the Content type of the item.
+        order: 44
+        type:
+          kind: Record
+          properties:
+            Id:
+              displayName: Id
+              order: 0
+              dynamicValuesConfig:
+                capability: List
+
+              type: String
+
+            Name:
+              displayName: Name
+              order: 1
+              type: String
+
+      "{FilenameWithExtension}":
+        displayName: File name with extension
+        description: For libraries, returns file name including extension. For lists, returns the title property.
+        order: 39
+        type: String
+
+      "{FullPath}":
+        displayName: Full Path
+        description: Full path of an item or a folder or a file
+        order: 41
+        type: String
+
+      "{Identifier}":
+        displayName: Identifier
+        description: Value that can be used in file related actions for selecting a file.
+        order: 34
+        type: String
+
+      "{IsFolder}":
+        displayName: IsFolder
+        description: True when the item is a folder, false otherwise.
+        order: 35
+        type: Boolean
+
+      "{Link}":
+        displayName: Link to item
+        description: Link that can be used to get to the file or list item. Only people with permissions to the item will be able to open the link.
+        order: 37
+        type: String
+
+      "{ModerationComment}":
+        displayName: Comments associated with the content approval of this list item
+        description: The comments associated with moderation of the list item.
+        order: 43
+        type: String
+
+      "{ModerationStatus}":
+        displayName: Content approval status
+        description: "The content approval status. It can be one of the following: Draft, Pending, Approved, or Rejected"
+        order: 42
+        type: String
+
+      "{Name}":
+        displayName: Name
+        description: File name of the item in document libraries, display name of the item in lists.
+        order: 38
+        type: String
+
+      "{Path}":
+        displayName: Folder path
+        description: Path to the folder the item is in, relative to the site address.
+        order: 40
+        type: String
+
+      "{Thumbnail}":
+        displayName: Thumbnail
+        description: URL to the thumbnails of the item in 3 different sizes, if available.
+        order: 36
+        type:
+          kind: Record
+          properties:
+            Large:
+              displayName: Large
+              description: URL to the largest size thumbnail of the item, if available.
+              order: 2
+              type: String
+
+            Medium:
+              displayName: Medium
+              description: URL to the standard size thumbnail of the item, if available.
+              order: 1
+              type: String
+
+            Small:
+              displayName: Small
+              description: URL to the small, highly compressed size thumbnail of the item, if available.
+              order: 0
+              type: String
+
+      "{TriggerWindowEndToken}":
+        displayName: Trigger Window End Token
+        description: A token expressing the time of the current flow check. Use this if you want to check if one or more columns were modified since the last flow check.
+        order: 47
+        type: String
+
+      "{TriggerWindowStartToken}":
+        displayName: Trigger Window Start Token
+        description: A token expressing the time of the last flow check. Use this if you want to check if one or more columns were modified since the last flow check.
+        order: 46
+        type: String
+
+      "{VersionNumber}":
+        displayName: Version number
+        description: The version number of the file or the list item.
+        order: 45
+        type: String
+
+      Author:
+        displayName: Created By
+        description: The user who created this item.
+        order: 19
+        type:
+          kind: Record
+          properties:
+            Claims:
+              displayName: Claims
+              description: Internal identifier for the user who created this item.
+              order: 0
+              dynamicValuesConfig:
+                capability: List
+
+              type: String
+
+            Department:
+              displayName: Department
+              description: Department name of the user who created this item.
+              order: 4
+              type: String
+
+            DisplayName:
+              displayName: DisplayName
+              description: The name of the user who created this item.
+              order: 1
+              type: String
+
+            Email:
+              displayName: Email
+              description: Email address of the user who created this item.
+              order: 2
+              type: String
+
+            JobTitle:
+              displayName: JobTitle
+              description: Job title of the user who created this item.
+              order: 5
+              type: String
+
+            Picture:
+              displayName: Picture
+              description: Link to a picture of the user who created this item.
+              order: 3
+              type: String
+
+      ComplianceAssetId:
+        displayName: Compliance Asset Id
+        order: 24
+        type: String
+
+      Created:
+        displayName: Created
+        description: When this item was created.
+        order: 33
+        type: DateTime
+
+      Editor:
+        displayName: Modified By
+        description: The user who last changed this item.
+        order: 21
+        type:
+          kind: Record
+          properties:
+            Claims:
+              displayName: Claims
+              description: Internal identifier for the user who last changed this item.
+              order: 0
+              dynamicValuesConfig:
+                capability: List
+
+              type: String
+
+            Department:
+              displayName: Department
+              description: Department name of the user who last changed this item.
+              order: 4
+              type: String
+
+            DisplayName:
+              displayName: DisplayName
+              description: The name of the user who last changed this item.
+              order: 1
+              type: String
+
+            Email:
+              displayName: Email
+              description: Email address of the user who last changed this item.
+              order: 2
+              type: String
+
+            JobTitle:
+              displayName: JobTitle
+              description: Job title of the user who last changed this item.
+              order: 5
+              type: String
+
+            Picture:
+              displayName: Picture
+              description: Link to a picture of the user who last changed this item.
+              order: 3
+              type: String
+
+      field_1:
+        displayName: NormalizedKey
+        order: 2
+        type: String
+
+      field_10:
+        displayName: ResourceLink
+        order: 7
+        type: String
+
+      field_11:
+        displayName: Escalation
+        order: 8
+        type:
+          kind: Record
+          properties:
+            Value:
+              displayName: Value
+              order: 0
+              dynamicValuesConfig:
+                capability: List
+
+              type: String
+
+      field_12:
+        displayName: EscalationAction
+        order: 9
+        type: String
+
+      field_13:
+        displayName: Folder
+        order: 10
+        type: String
+
+      field_14:
+        displayName: Email Address for Escalations
+        order: 11
+        type:
+          kind: Table
+          properties:
+            Claims:
+              displayName: Claims
+              order: 0
+              dynamicValuesConfig:
+                capability: List
+
+              type: String
+
+            Department:
+              displayName: Department
+              order: 4
+              type: String
+
+            DisplayName:
+              displayName: DisplayName
+              order: 1
+              type: String
+
+            Email:
+              displayName: Email
+              order: 2
+              type: String
+
+            JobTitle:
+              displayName: JobTitle
+              order: 5
+              type: String
+
+            Picture:
+              displayName: Picture
+              order: 3
+              type: String
+
+      field_15:
+        displayName: Category
+        order: 12
+        type: String
+
+      field_16:
+        displayName: Sub-Category
+        order: 13
+        type: String
+
+      field_17:
+        displayName: EvidenceSource
+        order: 14
+        type: String
+
+      field_19:
+        displayName: AgentResponseMode
+        order: 15
+        type: String
+
+      field_2:
+        displayName: Term Type
+        order: 3
+        type: String
+
+      field_20:
+        displayName: AgentRoutingTags
+        order: 16
+        type: String
+
+      field_21:
+        displayName: IsSensitive
+        order: 17
+        type: String
+
+      field_22:
+        displayName: DoNotAutoAnswer
+        order: 18
+        type: String
+
+      field_3:
+        displayName: Domain
+        order: 25
+        type: String
+
+      field_4:
+        displayName: Definition
+        order: 5
+        type: String
+
+      field_5:
+        displayName: PreferredUsage
+        order: 26
+        type: String
+
+      field_6:
+        displayName: Synonyms
+        order: 6
+        type: String
+
+      field_7:
+        displayName: Resource Link
+        order: 27
+        type: String
+
+      field_8:
+        displayName: Notes
+        order: 28
+        type: String
+
+      field_9:
+        displayName: OwnerUPN
+        order: 29
+        type:
+          kind: Table
+          properties:
+            Claims:
+              displayName: Claims
+              order: 0
+              dynamicValuesConfig:
+                capability: List
+
+              type: String
+
+            Department:
+              displayName: Department
+              order: 4
+              type: String
+
+            DisplayName:
+              displayName: DisplayName
+              order: 1
+              type: String
+
+            Email:
+              displayName: Email
+              order: 2
+              type: String
+
+            JobTitle:
+              displayName: JobTitle
+              order: 5
+              type: String
+
+            Picture:
+              displayName: Picture
+              order: 3
+              type: String
+
+      ID:
+        displayName: ID
+        description: List item id. Use this value for specifying the item to act on in other list related actions.
+        order: 0
+        type: Number
+
+      Modified:
+        displayName: Modified
+        description: When this item was last changed.
+        order: 20
+        type: DateTime
+
+      OData__ApprovalAssignedTo:
+        displayName: Approvers
+        order: 30
+        type:
+          kind: Table
+          properties:
+            Claims:
+              displayName: Claims
+              order: 0
+              dynamicValuesConfig:
+                capability: List
+
+              type: String
+
+            Department:
+              displayName: Department
+              order: 4
+              type: String
+
+            DisplayName:
+              displayName: DisplayName
+              order: 1
+              type: String
+
+            Email:
+              displayName: Email
+              order: 2
+              type: String
+
+            JobTitle:
+              displayName: JobTitle
+              order: 5
+              type: String
+
+            Picture:
+              displayName: Picture
+              order: 3
+              type: String
+
+      OData__ApprovalRespondedBy:
+        displayName: Responses
+        order: 31
+        type:
+          kind: Table
+          properties:
+            Claims:
+              displayName: Claims
+              order: 0
+              dynamicValuesConfig:
+                capability: List
+
+              type: String
+
+            Department:
+              displayName: Department
+              order: 4
+              type: String
+
+            DisplayName:
+              displayName: DisplayName
+              order: 1
+              type: String
+
+            Email:
+              displayName: Email
+              order: 2
+              type: String
+
+            JobTitle:
+              displayName: JobTitle
+              order: 5
+              type: String
+
+            Picture:
+              displayName: Picture
+              order: 3
+              type: String
+
+      OData__ApprovalSentBy:
+        displayName: Approval Creator
+        order: 32
+        type:
+          kind: Record
+          properties:
+            Claims:
+              displayName: Claims
+              order: 0
+              dynamicValuesConfig:
+                capability: List
+
+              type: String
+
+            Department:
+              displayName: Department
+              order: 4
+              type: String
+
+            DisplayName:
+              displayName: DisplayName
+              order: 1
+              type: String
+
+            Email:
+              displayName: Email
+              order: 2
+              type: String
+
+            JobTitle:
+              displayName: JobTitle
+              order: 5
+              type: String
+
+            Picture:
+              displayName: Picture
+              order: 3
+              type: String
+
+      OData__ColorTag:
+        displayName: Color Tag
+        order: 23
+        type: String
+
+      OData__x0024_Resources_x003a_core_x002:
+        displayName: Sign-off status
+        order: 22
+        type: String
+
+      Team:
+        displayName: Team
+        order: 4
+        type:
+          kind: Record
+          properties:
+            Value:
+              displayName: Value
+              order: 0
+              dynamicValuesConfig:
+                capability: List
+
+              type: String
+
+      Title:
+        displayName: Title
+        order: 1
+        type: String
+
+outputMode: All
+triggerCondition: true

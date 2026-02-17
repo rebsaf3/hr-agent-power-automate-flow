@@ -1,0 +1,15 @@
+<botcomponent schemaname="mspva_21d18a4d-9ae2-48af-94cf-25b244c804a8">
+  <category>Testing</category>
+  <componenttype>19</componenttype>
+  <description>Can you provide details about the company's retirement plan?</description>
+  <iscustomizable>0</iscustomizable>
+  <name>Can you provide details about the company's retirement plan?</name>
+  <parentbotcomponentid>
+    <schemaname>mspva_0f418975-e7f0-48b8-8399-51a42cc81d55</schemaname>
+  </parentbotcomponentid>
+  <parentbotid>
+    <schemaname>cr879_agent5BK6RB</schemaname>
+  </parentbotid>
+  <statecode>0</statecode>
+  <statuscode>1</statuscode>
+</botcomponent>

@@ -1,0 +1,15 @@
+<botcomponent schemaname="mspva_b729c602-b8aa-4fbb-ad99-7ec4e85a3ff5">
+  <category>Testing</category>
+  <componenttype>19</componenttype>
+  <description>What information should I provide to someone asking about parental leave?</description>
+  <iscustomizable>0</iscustomizable>
+  <name>What information should I provide to someone asking about parental leave?</name>
+  <parentbotcomponentid>
+    <schemaname>mspva_704df035-5e68-476a-9fe9-ac144b86426e</schemaname>
+  </parentbotcomponentid>
+  <parentbotid>
+    <schemaname>cr879_agent5BK6RB</schemaname>
+  </parentbotid>
+  <statecode>0</statecode>
+  <statuscode>1</statuscode>
+</botcomponent>

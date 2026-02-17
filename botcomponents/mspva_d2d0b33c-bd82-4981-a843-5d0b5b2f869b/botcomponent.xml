@@ -1,0 +1,15 @@
+<botcomponent schemaname="mspva_d2d0b33c-bd82-4981-a843-5d0b5b2f869b">
+  <category>Testing</category>
+  <componenttype>19</componenttype>
+  <description>How do I enroll in the commuter benefits program?</description>
+  <iscustomizable>0</iscustomizable>
+  <name>How do I enroll in the commuter benefits program?</name>
+  <parentbotcomponentid>
+    <schemaname>mspva_0f418975-e7f0-48b8-8399-51a42cc81d55</schemaname>
+  </parentbotcomponentid>
+  <parentbotid>
+    <schemaname>cr879_agent5BK6RB</schemaname>
+  </parentbotid>
+  <statecode>0</statecode>
+  <statuscode>1</statuscode>
+</botcomponent>

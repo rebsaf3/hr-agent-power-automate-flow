@@ -1,0 +1,15 @@
+<botcomponent schemaname="mspva_b6b58bb8-aff8-4509-a079-9d20958c771d">
+  <category>Testing</category>
+  <componenttype>19</componenttype>
+  <description>An employee emailed about accessing their W-2 forms. What is the correct response?</description>
+  <iscustomizable>0</iscustomizable>
+  <name>An employee emailed about accessing their W-2 forms. What is the correct response?</name>
+  <parentbotcomponentid>
+    <schemaname>mspva_704df035-5e68-476a-9fe9-ac144b86426e</schemaname>
+  </parentbotcomponentid>
+  <parentbotid>
+    <schemaname>cr879_agent5BK6RB</schemaname>
+  </parentbotid>
+  <statecode>0</statecode>
+  <statuscode>1</statuscode>
+</botcomponent>

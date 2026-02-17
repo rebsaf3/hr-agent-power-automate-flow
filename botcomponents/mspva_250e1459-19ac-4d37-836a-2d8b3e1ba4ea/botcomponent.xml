@@ -1,0 +1,15 @@
+<botcomponent schemaname="mspva_250e1459-19ac-4d37-836a-2d8b3e1ba4ea">
+  <category>Testing</category>
+  <componenttype>19</componenttype>
+  <description>How do I reply to an email about updating tax withholding forms?</description>
+  <iscustomizable>0</iscustomizable>
+  <name>How do I reply to an email about updating tax withholding forms?</name>
+  <parentbotcomponentid>
+    <schemaname>mspva_704df035-5e68-476a-9fe9-ac144b86426e</schemaname>
+  </parentbotcomponentid>
+  <parentbotid>
+    <schemaname>cr879_agent5BK6RB</schemaname>
+  </parentbotid>
+  <statecode>0</statecode>
+  <statuscode>1</statuscode>
+</botcomponent>

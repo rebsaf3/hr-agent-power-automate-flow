@@ -1,0 +1,9 @@
+kind: ExternalTriggerConfiguration
+externalTriggerSource:
+  kind: WorkflowExternalTrigger
+  flowId: 442d25f1-4dd9-f011-8544-7ced8d2237f5
+
+extensionData:
+  flowName: ba1e183e-786e-fca4-540a-d76e6ca4d8d7
+  flowUrl: /providers/Microsoft.ProcessSimple/environments/Default-2dc6507f-93b6-402a-8f75-bb11f1a524a1/flows/ba1e183e-786e-fca4-540a-d76e6ca4d8d7
+  triggerConnectionType: Office 365 Outlook

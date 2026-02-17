@@ -1,0 +1,12 @@
+<botcomponent schemaname="cr879_agent5BK6RB.topic.AskHR_Glossary_ymUbRgYqLCeZnMPZG0n75">
+  <category>Authoritative</category>
+  <componenttype>16</componenttype>
+  <description>SharePoint list used for routing only. Provides term and synonym matching via Title and field_6 plus routing signals Folder, Category, SubCategory and escalation signal EscalationValue returned as plain text. It is not an answer source. Approved answers come only from linked SharePoint resources referenced by glossary rows such as LinkedResourceKey and ResourceLink.</description>
+  <iscustomizable>0</iscustomizable>
+  <name>AskHR_Glossary</name>
+  <parentbotid>
+    <schemaname>cr879_agent5BK6RB</schemaname>
+  </parentbotid>
+  <statecode>0</statecode>
+  <statuscode>1</statuscode>
+</botcomponent>

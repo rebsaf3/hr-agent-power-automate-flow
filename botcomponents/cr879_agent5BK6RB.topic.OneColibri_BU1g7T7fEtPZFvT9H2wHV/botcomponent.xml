@@ -1,0 +1,12 @@
+<botcomponent schemaname="cr879_agent5BK6RB.topic.OneColibri_BU1g7T7fEtPZFvT9H2wHV">
+  <category>Authoritative</category>
+  <componenttype>16</componenttype>
+  <description>Primary approved content repository for the AskHR Inbox Agent. Contains SharePoint pages and documents that define official HR guidance and employee facing processes. The agent must use this source to retrieve and confirm answers, especially when the AskHR_Glossary routes to a specific ResourceLink or LinkedResourceKey, and may use it as a controlled fallback when the glossary has no match. The agent must not invent policy, steps, deadlines, or requirements and must only answer using information explicitly found in retrieved OneColibri content. This source is reference only and does not grant permission for mailbox actions, ticket submission, account access, or any other operational activity.</description>
+  <iscustomizable>0</iscustomizable>
+  <name>OneColibri</name>
+  <parentbotid>
+    <schemaname>cr879_agent5BK6RB</schemaname>
+  </parentbotid>
+  <statecode>0</statecode>
+  <statuscode>1</statuscode>
+</botcomponent>

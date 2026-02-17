@@ -1,0 +1,15 @@
+<botcomponent schemaname="mspva_20398bd7-f2d0-4fd9-bc4d-6e63fd2c8a73">
+  <category>Testing</category>
+  <componenttype>19</componenttype>
+  <description>Where can I find information about mental health resources?</description>
+  <iscustomizable>0</iscustomizable>
+  <name>Where can I find information about mental health resources?</name>
+  <parentbotcomponentid>
+    <schemaname>mspva_0f418975-e7f0-48b8-8399-51a42cc81d55</schemaname>
+  </parentbotcomponentid>
+  <parentbotid>
+    <schemaname>cr879_agent5BK6RB</schemaname>
+  </parentbotid>
+  <statecode>0</statecode>
+  <statuscode>1</statuscode>
+</botcomponent>

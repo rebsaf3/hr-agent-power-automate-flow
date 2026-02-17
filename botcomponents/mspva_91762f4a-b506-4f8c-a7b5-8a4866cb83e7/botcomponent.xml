@@ -1,0 +1,15 @@
+<botcomponent schemaname="mspva_91762f4a-b506-4f8c-a7b5-8a4866cb83e7">
+  <category>Testing</category>
+  <componenttype>19</componenttype>
+  <description>Where can I find information about employee recognition programs?</description>
+  <iscustomizable>0</iscustomizable>
+  <name>Where can I find information about employee recognition programs?</name>
+  <parentbotcomponentid>
+    <schemaname>mspva_0f418975-e7f0-48b8-8399-51a42cc81d55</schemaname>
+  </parentbotcomponentid>
+  <parentbotid>
+    <schemaname>cr879_agent5BK6RB</schemaname>
+  </parentbotid>
+  <statecode>0</statecode>
+  <statuscode>1</statuscode>
+</botcomponent>

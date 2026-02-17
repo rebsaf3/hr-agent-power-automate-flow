@@ -1,0 +1,15 @@
+<botcomponent schemaname="mspva_f884750a-e28c-4cc4-bb55-9259a20a723a">
+  <category>Testing</category>
+  <componenttype>19</componenttype>
+  <description>How do I request a workplace accommodation?</description>
+  <iscustomizable>0</iscustomizable>
+  <name>How do I request a workplace accommodation?</name>
+  <parentbotcomponentid>
+    <schemaname>mspva_0f418975-e7f0-48b8-8399-51a42cc81d55</schemaname>
+  </parentbotcomponentid>
+  <parentbotid>
+    <schemaname>cr879_agent5BK6RB</schemaname>
+  </parentbotid>
+  <statecode>0</statecode>
+  <statuscode>1</statuscode>
+</botcomponent>

@@ -1,0 +1,15 @@
+<botcomponent schemaname="mspva_73dd6043-2f34-4ab9-9a4a-da5f0051399b">
+  <category>Testing</category>
+  <componenttype>19</componenttype>
+  <description>How do I handle a request for clarification on the company’s attendance tracking system?</description>
+  <iscustomizable>0</iscustomizable>
+  <name>How do I handle a request for clarification on the company’s attendance tracking system?</name>
+  <parentbotcomponentid>
+    <schemaname>mspva_704df035-5e68-476a-9fe9-ac144b86426e</schemaname>
+  </parentbotcomponentid>
+  <parentbotid>
+    <schemaname>cr879_agent5BK6RB</schemaname>
+  </parentbotid>
+  <statecode>0</statecode>
+  <statuscode>1</statuscode>
+</botcomponent>

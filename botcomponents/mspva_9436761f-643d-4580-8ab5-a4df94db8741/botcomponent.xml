@@ -1,0 +1,15 @@
+<botcomponent schemaname="mspva_9436761f-643d-4580-8ab5-a4df94db8741">
+  <category>Testing</category>
+  <componenttype>19</componenttype>
+  <description>I received a question about updating personal information in our HR system. What should I reply?</description>
+  <iscustomizable>0</iscustomizable>
+  <name>I received a question about updating personal information in our HR system. What should I reply?</name>
+  <parentbotcomponentid>
+    <schemaname>mspva_d9354fec-7989-4ddc-9579-84ea9345a0c8</schemaname>
+  </parentbotcomponentid>
+  <parentbotid>
+    <schemaname>cr879_agent5BK6RB</schemaname>
+  </parentbotid>
+  <statecode>0</statecode>
+  <statuscode>1</statuscode>
+</botcomponent>

@@ -1,0 +1,15 @@
+<botcomponent schemaname="mspva_88fba1bb-8521-4514-87b1-bf8ad30dfefd">
+  <category>Testing</category>
+  <componenttype>19</componenttype>
+  <description>What should I include in a response to a query about workplace training opportunities?</description>
+  <iscustomizable>0</iscustomizable>
+  <name>What should I include in a response to a query about workplace training opportunities?</name>
+  <parentbotcomponentid>
+    <schemaname>mspva_704df035-5e68-476a-9fe9-ac144b86426e</schemaname>
+  </parentbotcomponentid>
+  <parentbotid>
+    <schemaname>cr879_agent5BK6RB</schemaname>
+  </parentbotid>
+  <statecode>0</statecode>
+  <statuscode>1</statuscode>
+</botcomponent>

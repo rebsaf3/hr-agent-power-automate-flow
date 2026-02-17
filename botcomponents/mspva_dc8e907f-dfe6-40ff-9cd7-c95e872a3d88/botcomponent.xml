@@ -1,0 +1,15 @@
+<botcomponent schemaname="mspva_dc8e907f-dfe6-40ff-9cd7-c95e872a3d88">
+  <category>Testing</category>
+  <componenttype>19</componenttype>
+  <description>What information should I provide to someone asking about the process for requesting a flexible spending account?</description>
+  <iscustomizable>0</iscustomizable>
+  <name>What information should I provide to someone asking about the process for requesting a flexible spending account?</name>
+  <parentbotcomponentid>
+    <schemaname>mspva_d9354fec-7989-4ddc-9579-84ea9345a0c8</schemaname>
+  </parentbotcomponentid>
+  <parentbotid>
+    <schemaname>cr879_agent5BK6RB</schemaname>
+  </parentbotid>
+  <statecode>0</statecode>
+  <statuscode>1</statuscode>
+</botcomponent>

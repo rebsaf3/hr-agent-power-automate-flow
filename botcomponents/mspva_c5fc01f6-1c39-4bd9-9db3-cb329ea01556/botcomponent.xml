@@ -1,0 +1,15 @@
+<botcomponent schemaname="mspva_c5fc01f6-1c39-4bd9-9db3-cb329ea01556">
+  <category>Testing</category>
+  <componenttype>19</componenttype>
+  <description>I received a question about leave policies in the AskHR inbox. What should I reply?</description>
+  <iscustomizable>0</iscustomizable>
+  <name>I received a question about leave policies in the AskHR inbox. What should I reply?</name>
+  <parentbotcomponentid>
+    <schemaname>mspva_704df035-5e68-476a-9fe9-ac144b86426e</schemaname>
+  </parentbotcomponentid>
+  <parentbotid>
+    <schemaname>cr879_agent5BK6RB</schemaname>
+  </parentbotid>
+  <statecode>0</statecode>
+  <statuscode>1</statuscode>
+</botcomponent>

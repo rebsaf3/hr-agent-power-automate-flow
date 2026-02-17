@@ -1,0 +1,15 @@
+<botcomponent schemaname="mspva_2b4ba331-0480-4cbc-911d-69e51574db36">
+  <category>Testing</category>
+  <componenttype>19</componenttype>
+  <description>How do I assign the correct category to an email about payroll discrepancies?</description>
+  <iscustomizable>0</iscustomizable>
+  <name>How do I assign the correct category to an email about payroll discrepancies?</name>
+  <parentbotcomponentid>
+    <schemaname>mspva_d9354fec-7989-4ddc-9579-84ea9345a0c8</schemaname>
+  </parentbotcomponentid>
+  <parentbotid>
+    <schemaname>cr879_agent5BK6RB</schemaname>
+  </parentbotid>
+  <statecode>0</statecode>
+  <statuscode>1</statuscode>
+</botcomponent>

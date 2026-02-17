@@ -1,0 +1,15 @@
+<botcomponent schemaname="mspva_182c4a3e-77dc-466c-b601-7599e01c5d62">
+  <category>Testing</category>
+  <componenttype>19</componenttype>
+  <description>Can you help me respond to a request for a copy of the employee handbook?</description>
+  <iscustomizable>0</iscustomizable>
+  <name>Can you help me respond to a request for a copy of the employee handbook?</name>
+  <parentbotcomponentid>
+    <schemaname>mspva_704df035-5e68-476a-9fe9-ac144b86426e</schemaname>
+  </parentbotcomponentid>
+  <parentbotid>
+    <schemaname>cr879_agent5BK6RB</schemaname>
+  </parentbotid>
+  <statecode>0</statecode>
+  <statuscode>1</statuscode>
+</botcomponent>

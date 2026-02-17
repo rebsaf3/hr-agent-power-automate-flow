@@ -1,0 +1,15 @@
+<botcomponent schemaname="mspva_f1137921-0c56-4327-a427-8dbccd402f36">
+  <category>Testing</category>
+  <componenttype>19</componenttype>
+  <description>What information should I provide to someone asking about workplace accommodations?</description>
+  <iscustomizable>0</iscustomizable>
+  <name>What information should I provide to someone asking about workplace accommodations?</name>
+  <parentbotcomponentid>
+    <schemaname>mspva_704df035-5e68-476a-9fe9-ac144b86426e</schemaname>
+  </parentbotcomponentid>
+  <parentbotid>
+    <schemaname>cr879_agent5BK6RB</schemaname>
+  </parentbotid>
+  <statecode>0</statecode>
+  <statuscode>1</statuscode>
+</botcomponent>

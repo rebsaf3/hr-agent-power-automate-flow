@@ -1,0 +1,15 @@
+<botcomponent schemaname="mspva_8666a9db-7399-4d45-b0e7-bf07d7d201ab">
+  <category>Testing</category>
+  <componenttype>19</componenttype>
+  <description>What is the appropriate reply to a question about medical leave eligibility?</description>
+  <iscustomizable>0</iscustomizable>
+  <name>What is the appropriate reply to a question about medical leave eligibility?</name>
+  <parentbotcomponentid>
+    <schemaname>mspva_704df035-5e68-476a-9fe9-ac144b86426e</schemaname>
+  </parentbotcomponentid>
+  <parentbotid>
+    <schemaname>cr879_agent5BK6RB</schemaname>
+  </parentbotid>
+  <statecode>0</statecode>
+  <statuscode>1</statuscode>
+</botcomponent>

@@ -1,0 +1,15 @@
+<botcomponent schemaname="mspva_74a9c647-46e0-48e4-b3f4-8851f20f32e3">
+  <category>Testing</category>
+  <componenttype>19</componenttype>
+  <description>An employee wants to know how to request a flexible schedule. What should I reply?</description>
+  <iscustomizable>0</iscustomizable>
+  <name>An employee wants to know how to request a flexible schedule. What should I reply?</name>
+  <parentbotcomponentid>
+    <schemaname>mspva_704df035-5e68-476a-9fe9-ac144b86426e</schemaname>
+  </parentbotcomponentid>
+  <parentbotid>
+    <schemaname>cr879_agent5BK6RB</schemaname>
+  </parentbotid>
+  <statecode>0</statecode>
+  <statuscode>1</statuscode>
+</botcomponent>

@@ -1,0 +1,15 @@
+<botcomponent schemaname="mspva_4a497fc0-235d-4237-b3ba-1b195b693435">
+  <category>Testing</category>
+  <componenttype>19</componenttype>
+  <description>What should I include in a response to a question about dependent benefits coverage?</description>
+  <iscustomizable>0</iscustomizable>
+  <name>What should I include in a response to a question about dependent benefits coverage?</name>
+  <parentbotcomponentid>
+    <schemaname>mspva_d9354fec-7989-4ddc-9579-84ea9345a0c8</schemaname>
+  </parentbotcomponentid>
+  <parentbotid>
+    <schemaname>cr879_agent5BK6RB</schemaname>
+  </parentbotid>
+  <statecode>0</statecode>
+  <statuscode>1</statuscode>
+</botcomponent>

@@ -1,0 +1,15 @@
+<botcomponent schemaname="mspva_5dd5494c-a610-4e67-ba8c-b630448d75d2">
+  <category>Testing</category>
+  <componenttype>19</componenttype>
+  <description>What are the guidelines for taking unpaid leave?</description>
+  <iscustomizable>0</iscustomizable>
+  <name>What are the guidelines for taking unpaid leave?</name>
+  <parentbotcomponentid>
+    <schemaname>mspva_0f418975-e7f0-48b8-8399-51a42cc81d55</schemaname>
+  </parentbotcomponentid>
+  <parentbotid>
+    <schemaname>cr879_agent5BK6RB</schemaname>
+  </parentbotid>
+  <statecode>0</statecode>
+  <statuscode>1</statuscode>
+</botcomponent>

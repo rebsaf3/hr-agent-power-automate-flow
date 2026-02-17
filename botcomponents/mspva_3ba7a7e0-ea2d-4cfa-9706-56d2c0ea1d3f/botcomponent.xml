@@ -1,0 +1,15 @@
+<botcomponent schemaname="mspva_3ba7a7e0-ea2d-4cfa-9706-56d2c0ea1d3f">
+  <category>Testing</category>
+  <componenttype>19</componenttype>
+  <description>mspva_3ba7a7e0-ea2d-4cfa-9706-56d2c0ea1d3f</description>
+  <iscustomizable>0</iscustomizable>
+  <name>mspva_3ba7a7e0-ea2d-4cfa-9706-56d2c0ea1d3f</name>
+  <parentbotcomponentid>
+    <schemaname>mspva_d97edd34-fd60-4d6d-abe5-c7eb73f988c1</schemaname>
+  </parentbotcomponentid>
+  <parentbotid>
+    <schemaname>cr879_agent5BK6RB</schemaname>
+  </parentbotid>
+  <statecode>0</statecode>
+  <statuscode>1</statuscode>
+</botcomponent>

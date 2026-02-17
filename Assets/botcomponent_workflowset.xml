@@ -1,0 +1,5 @@
+<botcomponent_workflowset>
+  <botcomponent_workflow botcomponentid.schemaname="cr879_agent5BK6RB.ExternalTriggerComponent.WhenanewemailarrivesV.08fbdc9b-8056-4b53-b5ef-c1041f5ca44" workflowid.workflowid="442d25f1-4dd9-f011-8544-7ced8d2237f5">
+    <iscustomizable>1</iscustomizable>
+  </botcomponent_workflow>
+</botcomponent_workflowset>

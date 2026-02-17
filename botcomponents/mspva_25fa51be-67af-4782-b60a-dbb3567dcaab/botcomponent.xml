@@ -1,0 +1,15 @@
+<botcomponent schemaname="mspva_25fa51be-67af-4782-b60a-dbb3567dcaab">
+  <category>Testing</category>
+  <componenttype>19</componenttype>
+  <description>Can you draft a reply for an inquiry about employee recognition programs?</description>
+  <iscustomizable>0</iscustomizable>
+  <name>Can you draft a reply for an inquiry about employee recognition programs?</name>
+  <parentbotcomponentid>
+    <schemaname>mspva_704df035-5e68-476a-9fe9-ac144b86426e</schemaname>
+  </parentbotcomponentid>
+  <parentbotid>
+    <schemaname>cr879_agent5BK6RB</schemaname>
+  </parentbotid>
+  <statecode>0</statecode>
+  <statuscode>1</statuscode>
+</botcomponent>

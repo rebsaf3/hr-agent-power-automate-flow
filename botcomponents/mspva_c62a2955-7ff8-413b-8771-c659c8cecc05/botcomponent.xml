@@ -1,0 +1,15 @@
+<botcomponent schemaname="mspva_c62a2955-7ff8-413b-8771-c659c8cecc05">
+  <category>Testing</category>
+  <componenttype>19</componenttype>
+  <description>How do I respond to an inquiry about the process for updating emergency contacts?</description>
+  <iscustomizable>0</iscustomizable>
+  <name>How do I respond to an inquiry about the process for updating emergency contacts?</name>
+  <parentbotcomponentid>
+    <schemaname>mspva_d9354fec-7989-4ddc-9579-84ea9345a0c8</schemaname>
+  </parentbotcomponentid>
+  <parentbotid>
+    <schemaname>cr879_agent5BK6RB</schemaname>
+  </parentbotid>
+  <statecode>0</statecode>
+  <statuscode>1</statuscode>
+</botcomponent>

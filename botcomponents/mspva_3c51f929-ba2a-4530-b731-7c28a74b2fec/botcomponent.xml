@@ -1,0 +1,15 @@
+<botcomponent schemaname="mspva_3c51f929-ba2a-4530-b731-7c28a74b2fec">
+  <category>Testing</category>
+  <componenttype>19</componenttype>
+  <description>Can you provide information about the employee assistance program?</description>
+  <iscustomizable>0</iscustomizable>
+  <name>Can you provide information about the employee assistance program?</name>
+  <parentbotcomponentid>
+    <schemaname>mspva_1fe0c45b-d77f-4894-a7ec-4e284cb8611d</schemaname>
+  </parentbotcomponentid>
+  <parentbotid>
+    <schemaname>cr879_agent5BK6RB</schemaname>
+  </parentbotid>
+  <statecode>0</statecode>
+  <statuscode>1</statuscode>
+</botcomponent>

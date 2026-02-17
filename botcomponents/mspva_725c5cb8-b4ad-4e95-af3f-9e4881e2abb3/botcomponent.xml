@@ -1,0 +1,15 @@
+<botcomponent schemaname="mspva_725c5cb8-b4ad-4e95-af3f-9e4881e2abb3">
+  <category>Testing</category>
+  <componenttype>19</componenttype>
+  <description>What is the process for returning company equipment after leaving?</description>
+  <iscustomizable>0</iscustomizable>
+  <name>What is the process for returning company equipment after leaving?</name>
+  <parentbotcomponentid>
+    <schemaname>mspva_1fe0c45b-d77f-4894-a7ec-4e284cb8611d</schemaname>
+  </parentbotcomponentid>
+  <parentbotid>
+    <schemaname>cr879_agent5BK6RB</schemaname>
+  </parentbotid>
+  <statecode>0</statecode>
+  <statuscode>1</statuscode>
+</botcomponent>

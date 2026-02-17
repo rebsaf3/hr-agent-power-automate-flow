@@ -1,0 +1,15 @@
+<botcomponent schemaname="mspva_3668f3ff-71a1-4a7a-a24e-b9118e55640a">
+  <category>Testing</category>
+  <componenttype>19</componenttype>
+  <description>An employee asked about the process for applying for a leave of absence. What should I say?</description>
+  <iscustomizable>0</iscustomizable>
+  <name>An employee asked about the process for applying for a leave of absence. What should I say?</name>
+  <parentbotcomponentid>
+    <schemaname>mspva_d9354fec-7989-4ddc-9579-84ea9345a0c8</schemaname>
+  </parentbotcomponentid>
+  <parentbotid>
+    <schemaname>cr879_agent5BK6RB</schemaname>
+  </parentbotid>
+  <statecode>0</statecode>
+  <statuscode>1</statuscode>
+</botcomponent>

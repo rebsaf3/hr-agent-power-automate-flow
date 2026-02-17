@@ -1,0 +1,15 @@
+<botcomponent schemaname="mspva_5649df7f-2a92-42cc-83d0-29f175ef934d">
+  <category>Testing</category>
+  <componenttype>19</componenttype>
+  <description>How do I find out if I’m eligible for overtime pay?</description>
+  <iscustomizable>0</iscustomizable>
+  <name>How do I find out if I’m eligible for overtime pay?</name>
+  <parentbotcomponentid>
+    <schemaname>mspva_1fe0c45b-d77f-4894-a7ec-4e284cb8611d</schemaname>
+  </parentbotcomponentid>
+  <parentbotid>
+    <schemaname>cr879_agent5BK6RB</schemaname>
+  </parentbotid>
+  <statecode>0</statecode>
+  <statuscode>1</statuscode>
+</botcomponent>

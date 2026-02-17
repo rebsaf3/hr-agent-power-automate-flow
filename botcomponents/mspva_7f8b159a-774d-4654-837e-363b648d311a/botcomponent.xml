@@ -1,0 +1,15 @@
+<botcomponent schemaname="mspva_7f8b159a-774d-4654-837e-363b648d311a">
+  <category>Testing</category>
+  <componenttype>19</componenttype>
+  <description>What information should I provide to someone asking about the process for correcting a payroll error?</description>
+  <iscustomizable>0</iscustomizable>
+  <name>What information should I provide to someone asking about the process for correcting a payroll error?</name>
+  <parentbotcomponentid>
+    <schemaname>mspva_d9354fec-7989-4ddc-9579-84ea9345a0c8</schemaname>
+  </parentbotcomponentid>
+  <parentbotid>
+    <schemaname>cr879_agent5BK6RB</schemaname>
+  </parentbotid>
+  <statecode>0</statecode>
+  <statuscode>1</statuscode>
+</botcomponent>

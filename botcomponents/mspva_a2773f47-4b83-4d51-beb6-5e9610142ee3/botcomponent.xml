@@ -1,0 +1,15 @@
+<botcomponent schemaname="mspva_a2773f47-4b83-4d51-beb6-5e9610142ee3">
+  <category>Testing</category>
+  <componenttype>19</componenttype>
+  <description>What is the company's policy on overtime pay?</description>
+  <iscustomizable>0</iscustomizable>
+  <name>What is the company's policy on overtime pay?</name>
+  <parentbotcomponentid>
+    <schemaname>mspva_0f418975-e7f0-48b8-8399-51a42cc81d55</schemaname>
+  </parentbotcomponentid>
+  <parentbotid>
+    <schemaname>cr879_agent5BK6RB</schemaname>
+  </parentbotid>
+  <statecode>0</statecode>
+  <statuscode>1</statuscode>
+</botcomponent>

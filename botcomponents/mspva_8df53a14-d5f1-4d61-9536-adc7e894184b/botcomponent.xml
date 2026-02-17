@@ -1,0 +1,15 @@
+<botcomponent schemaname="mspva_8df53a14-d5f1-4d61-9536-adc7e894184b">
+  <category>Testing</category>
+  <componenttype>19</componenttype>
+  <description>Where can I find information about the company's holiday schedule?</description>
+  <iscustomizable>0</iscustomizable>
+  <name>Where can I find information about the company's holiday schedule?</name>
+  <parentbotcomponentid>
+    <schemaname>mspva_0f418975-e7f0-48b8-8399-51a42cc81d55</schemaname>
+  </parentbotcomponentid>
+  <parentbotid>
+    <schemaname>cr879_agent5BK6RB</schemaname>
+  </parentbotid>
+  <statecode>0</statecode>
+  <statuscode>1</statuscode>
+</botcomponent>

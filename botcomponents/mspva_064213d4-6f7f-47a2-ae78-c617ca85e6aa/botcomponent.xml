@@ -1,0 +1,15 @@
+<botcomponent schemaname="mspva_064213d4-6f7f-47a2-ae78-c617ca85e6aa">
+  <category>Testing</category>
+  <componenttype>19</componenttype>
+  <description>How do I respond to an inquiry about flexible work hours?</description>
+  <iscustomizable>0</iscustomizable>
+  <name>How do I respond to an inquiry about flexible work hours?</name>
+  <parentbotcomponentid>
+    <schemaname>mspva_d9354fec-7989-4ddc-9579-84ea9345a0c8</schemaname>
+  </parentbotcomponentid>
+  <parentbotid>
+    <schemaname>cr879_agent5BK6RB</schemaname>
+  </parentbotid>
+  <statecode>0</statecode>
+  <statuscode>1</statuscode>
+</botcomponent>

@@ -1,0 +1,14 @@
+kind: TaskDialog
+inputs:
+  - kind: AutomaticTaskInput
+    propertyName: Email_20Payload
+    name: Email Payload
+    shouldPromptUser: true
+
+modelDisplayName: HR Email Review And Analysis
+modelDescription: This prompt analyzes an Outlook email—Even if it contains a long reply chain—and extracts only the most recent message, cleans it, and summarizes it into a consistent JSON structure. It identifies the sender’s intent, key points, action items, sentiment, urgency, and important keywords. It also adds a single line of context from earlier messages in the thread so an automation agent can understand the broader conversation while still focusing on the latest request.
+action:
+  kind: InvokeAIBuilderModelTaskAction
+  aIModelId: 45332cdb-0610-47ab-8156-51e004cf6c8d
+
+outputMode: All

@@ -1,0 +1,15 @@
+<botcomponent schemaname="mspva_87d332f0-1948-46a1-9ac4-cb2c967e5481">
+  <category>Testing</category>
+  <componenttype>19</componenttype>
+  <description>How do I request a statement of earnings for a specific year?</description>
+  <iscustomizable>0</iscustomizable>
+  <name>How do I request a statement of earnings for a specific year?</name>
+  <parentbotcomponentid>
+    <schemaname>mspva_1fe0c45b-d77f-4894-a7ec-4e284cb8611d</schemaname>
+  </parentbotcomponentid>
+  <parentbotid>
+    <schemaname>cr879_agent5BK6RB</schemaname>
+  </parentbotid>
+  <statecode>0</statecode>
+  <statuscode>1</statuscode>
+</botcomponent>

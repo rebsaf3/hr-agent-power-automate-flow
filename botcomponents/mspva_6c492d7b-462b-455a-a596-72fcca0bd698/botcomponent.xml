@@ -1,0 +1,15 @@
+<botcomponent schemaname="mspva_6c492d7b-462b-455a-a596-72fcca0bd698">
+  <category>Testing</category>
+  <componenttype>19</componenttype>
+  <description>Where do I find information about employee discounts?</description>
+  <iscustomizable>0</iscustomizable>
+  <name>Where do I find information about employee discounts?</name>
+  <parentbotcomponentid>
+    <schemaname>mspva_1fe0c45b-d77f-4894-a7ec-4e284cb8611d</schemaname>
+  </parentbotcomponentid>
+  <parentbotid>
+    <schemaname>cr879_agent5BK6RB</schemaname>
+  </parentbotid>
+  <statecode>0</statecode>
+  <statuscode>1</statuscode>
+</botcomponent>

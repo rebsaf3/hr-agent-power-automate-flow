@@ -1,0 +1,15 @@
+<botcomponent schemaname="mspva_ad3674ad-2c77-4e52-bdf4-456f23fc8e59">
+  <category>Testing</category>
+  <componenttype>19</componenttype>
+  <description>What should I include in a response to a query about job classification?</description>
+  <iscustomizable>0</iscustomizable>
+  <name>What should I include in a response to a query about job classification?</name>
+  <parentbotcomponentid>
+    <schemaname>mspva_704df035-5e68-476a-9fe9-ac144b86426e</schemaname>
+  </parentbotcomponentid>
+  <parentbotid>
+    <schemaname>cr879_agent5BK6RB</schemaname>
+  </parentbotid>
+  <statecode>0</statecode>
+  <statuscode>1</statuscode>
+</botcomponent>

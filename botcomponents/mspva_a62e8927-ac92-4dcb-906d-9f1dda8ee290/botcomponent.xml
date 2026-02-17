@@ -1,0 +1,15 @@
+<botcomponent schemaname="mspva_a62e8927-ac92-4dcb-906d-9f1dda8ee290">
+  <category>Testing</category>
+  <componenttype>19</componenttype>
+  <description>Where can I find information about short-term disability benefits?</description>
+  <iscustomizable>0</iscustomizable>
+  <name>Where can I find information about short-term disability benefits?</name>
+  <parentbotcomponentid>
+    <schemaname>mspva_0f418975-e7f0-48b8-8399-51a42cc81d55</schemaname>
+  </parentbotcomponentid>
+  <parentbotid>
+    <schemaname>cr879_agent5BK6RB</schemaname>
+  </parentbotid>
+  <statecode>0</statecode>
+  <statuscode>1</statuscode>
+</botcomponent>

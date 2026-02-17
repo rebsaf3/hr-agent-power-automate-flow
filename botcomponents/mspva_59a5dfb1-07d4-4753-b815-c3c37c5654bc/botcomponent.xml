@@ -1,0 +1,15 @@
+<botcomponent schemaname="mspva_59a5dfb1-07d4-4753-b815-c3c37c5654bc">
+  <category>Testing</category>
+  <componenttype>19</componenttype>
+  <description>How do I submit a complaint about workplace harassment?</description>
+  <iscustomizable>0</iscustomizable>
+  <name>How do I submit a complaint about workplace harassment?</name>
+  <parentbotcomponentid>
+    <schemaname>mspva_0f418975-e7f0-48b8-8399-51a42cc81d55</schemaname>
+  </parentbotcomponentid>
+  <parentbotid>
+    <schemaname>cr879_agent5BK6RB</schemaname>
+  </parentbotid>
+  <statecode>0</statecode>
+  <statuscode>1</statuscode>
+</botcomponent>

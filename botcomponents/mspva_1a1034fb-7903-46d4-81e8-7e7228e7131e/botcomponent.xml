@@ -1,0 +1,15 @@
+<botcomponent schemaname="mspva_1a1034fb-7903-46d4-81e8-7e7228e7131e">
+  <category>Testing</category>
+  <componenttype>19</componenttype>
+  <description>How do I handle a request for clarification on bereavement policy?</description>
+  <iscustomizable>0</iscustomizable>
+  <name>How do I handle a request for clarification on bereavement policy?</name>
+  <parentbotcomponentid>
+    <schemaname>mspva_704df035-5e68-476a-9fe9-ac144b86426e</schemaname>
+  </parentbotcomponentid>
+  <parentbotid>
+    <schemaname>cr879_agent5BK6RB</schemaname>
+  </parentbotid>
+  <statecode>0</statecode>
+  <statuscode>1</statuscode>
+</botcomponent>

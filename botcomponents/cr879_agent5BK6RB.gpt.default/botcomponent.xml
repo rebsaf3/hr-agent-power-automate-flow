@@ -1,0 +1,11 @@
+<botcomponent schemaname="cr879_agent5BK6RB.gpt.default">
+  <componenttype>15</componenttype>
+  <description>Drafts reply bodies for AskHR inbox emails by processing the newest message, selecting keywords from a structured summary JSON when available, routing through AskHR_Glossary, and answering only from approved SharePoint content retrieved through SharePoint tools. Enforces no guessing and no invented policy. Glossary entries may contain internal guidance, but employee facing replies must include only employee informational content and must never include internal configuration, routing, escalation logic, tool details, field names, or OData filters. If approved content is missing or does not directly support the answer, outputs the No Knowledge Found reply body. Also outputs routing metadata for Power Automate: Folder, Category, SubCategory, Sentiment.</description>
+  <iscustomizable>0</iscustomizable>
+  <name>AskHR Inbox Agent</name>
+  <parentbotid>
+    <schemaname>cr879_agent5BK6RB</schemaname>
+  </parentbotid>
+  <statecode>0</statecode>
+  <statuscode>1</statuscode>
+</botcomponent>

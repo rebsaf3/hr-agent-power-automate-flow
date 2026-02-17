@@ -1,0 +1,660 @@
+{
+  "properties": {
+    "connectionReferences": {
+      "shared_office365": {
+        "api": {
+          "name": "shared_office365"
+        },
+        "connection": {
+          "connectionReferenceLogicalName": "cr879_hrM365Agent.shared_office365.shared-office365-dd02a29a-9359-44ad-a64a-cc3e034df767"
+        },
+        "runtimeSource": "embedded"
+      },
+      "shared_microsoftcopilotstudio": {
+        "api": {
+          "name": "shared_microsoftcopilotstudio"
+        },
+        "connection": {
+          "connectionReferenceLogicalName": "cr879_sharedmicrosoftcopilotstudio_37820"
+        },
+        "runtimeSource": "embedded"
+      },
+      "shared_commondataserviceforapps": {
+        "api": {
+          "name": "shared_commondataserviceforapps"
+        },
+        "connection": {
+          "connectionReferenceLogicalName": "new_sharedcommondataserviceforapps_4080e"
+        },
+        "runtimeSource": "embedded"
+      },
+      "shared_office365-1": {
+        "api": {
+          "name": "shared_office365"
+        },
+        "connection": {
+          "connectionReferenceLogicalName": "cr879_hrM365Agent.shared_office365.73cd37ed06014cc49a6603fe9a9d0082"
+        },
+        "runtimeSource": "embedded"
+      },
+      "shared_sharepointonline-1": {
+        "api": {
+          "name": "shared_sharepointonline"
+        },
+        "connection": {
+          "connectionReferenceLogicalName": "cr879_agent5BK6RB.shared_sharepointonline.82a74eceac0f4196967bea9441578b5d"
+        },
+        "runtimeSource": "embedded"
+      }
+    },
+    "definition": {
+      "$schema": "https://schema.management.azure.com/providers/Microsoft.Logic/schemas/2016-06-01/workflowdefinition.json#",
+      "contentVersion": "1.0.0.0",
+      "parameters": {
+        "$authentication": {
+          "defaultValue": {},
+          "type": "SecureObject"
+        },
+        "$connections": {
+          "defaultValue": {},
+          "type": "Object"
+        }
+      },
+      "triggers": {
+        "When_a_new_email_arrives_(V3)": {
+          "type": "OpenApiConnectionNotification",
+          "inputs": {
+            "parameters": {
+              "to": "AskHR@colibrigroup.com",
+              "folderPath": "Id::AQMkADk4ZWI5ZjZmLTVlMWItNDM2MS1iN2M0LTU1AGRjN2VjYjI5MzEALgAAA_xGsBJDzsdFpvfApasWOBoBAB_D--hHNEhJuNNDxguHVR4AAAIBDAAAAA=="
+            },
+            "host": {
+              "apiId": "/providers/Microsoft.PowerApps/apis/shared_office365",
+              "operationId": "OnNewEmailV3",
+              "connectionName": "shared_office365"
+            }
+          },
+          "metadata": {
+            "Id::AAMkAGI5OWE0NmUxLTUxNjYtNDljMi1iZTVmLWIzOWRmZDc1ZjQ2ZAAuAAAAAACOMKLv6f6BQrFXAVX7MqLuAQBlfxm7FQORSbypBcVN6S0xAAAAAAEMAAA=": "Inbox",
+            "operationMetadataId": "5776054d-e061-4fb3-9f8b-eec2b431ae1a",
+            "Id::AQMkADk4ZWI5ZjZmLTVlMWItNDM2MS1iN2M0LTU1AGRjN2VjYjI5MzEALgAAA_xGsBJDzsdFpvfApasWOBoBAB_D--hHNEhJuNNDxguHVR4AAAIBDAAAAA==": "Inbox"
+          }
+        }
+      },
+      "actions": {
+        "Terminate": {
+          "type": "Terminate",
+          "inputs": {
+            "runStatus": "Succeeded"
+          },
+          "runAfter": {
+            "For_each": [
+              "Succeeded"
+            ]
+          },
+          "metadata": {
+            "operationMetadataId": "c8b51fd7-c824-4224-9c38-d9c8dff84dfa"
+          }
+        },
+        "For_each": {
+          "type": "Foreach",
+          "foreach": "@triggerBody()?['value']\r\n",
+          "actions": {
+            "Send_Email_Payload_To_Agent": {
+              "type": "OpenApiConnectionWebhook",
+              "inputs": {
+                "parameters": {
+                  "Copilot": "cr879_agent5BK6RB",
+                  "body/message": "@string(body('Parse_JSON'))\r\n"
+                },
+                "host": {
+                  "apiId": "/providers/Microsoft.PowerApps/apis/shared_microsoftcopilotstudio",
+                  "operationId": "ExecuteCopilotAsyncV2",
+                  "connectionName": "shared_microsoftcopilotstudio"
+                }
+              },
+              "runAfter": {
+                "Parse_JSON": [
+                  "Succeeded"
+                ]
+              },
+              "metadata": {
+                "operationMetadataId": "f13dbd54-4e07-4e1c-bf7c-7efad0e2517f"
+              }
+            },
+            "ReplyText": {
+              "type": "Compose",
+              "inputs": "@trim(\r\n  first(\r\n    split(\r\n      last(\r\n        split(\r\n          outputs('Send_Email_Payload_To_Agent')?['body']?['lastResponse'],\r\n          '<<<REPLY_START>>>'\r\n        )\r\n      ),\r\n      '<<<REPLY_END>>>'\r\n    )\r\n  )\r\n)\r\n",
+              "runAfter": {
+                "Run_a_prompt": [
+                  "Succeeded"
+                ]
+              }
+            },
+            "FolderValue": {
+              "type": "Compose",
+              "inputs": "@if(\r\n  or(\r\n    empty(outputs('Send_Email_Payload_To_Agent')?['body']?['lastResponse']),\r\n    not(contains(outputs('Send_Email_Payload_To_Agent')?['body']?['lastResponse'], '<<<ROUTING_START>>>'))\r\n  ),\r\n  'INBOX',\r\n  trim(\r\n    first(\r\n      split(\r\n        last(\r\n          split(\r\n            first(\r\n              split(\r\n                last(\r\n                  split(\r\n                    outputs('Send_Email_Payload_To_Agent')?['body']?['lastResponse'],\r\n                    '<<<ROUTING_START>>>'\r\n                  )\r\n                ),\r\n                '<<<ROUTING_END>>>'\r\n              )\r\n            ),\r\n            'Folder='\r\n          )\r\n        ),\r\n        'Category='\r\n      )\r\n    )\r\n  )\r\n)\r\n",
+              "runAfter": {
+                "ReplyText": [
+                  "Succeeded"
+                ]
+              }
+            },
+            "CategoryValue": {
+              "type": "Compose",
+              "inputs": "@if(\r\n  or(\r\n    empty(outputs('Send_Email_Payload_To_Agent')?['body']?['lastResponse']),\r\n    not(contains(outputs('Send_Email_Payload_To_Agent')?['body']?['lastResponse'], '<<<ROUTING_START>>>'))\r\n  ),\r\n  'No Knowledge',\r\n  if(\r\n    equals(\r\n      trim(\r\n        first(\r\n          split(\r\n            last(\r\n              split(\r\n                first(\r\n                  split(\r\n                    last(\r\n                      split(\r\n                        outputs('Send_Email_Payload_To_Agent')?['body']?['lastResponse'],\r\n                        '<<<ROUTING_START>>>'\r\n                      )\r\n                    ),\r\n                    '<<<ROUTING_END>>>'\r\n                  )\r\n                ),\r\n                'Category='\r\n              )\r\n            ),\r\n            'Sentiment='\r\n          )\r\n        )\r\n      ),\r\n      trim(\r\n        first(\r\n          split(\r\n            last(\r\n              split(\r\n                first(\r\n                  split(\r\n                    last(\r\n                      split(\r\n                        outputs('Send_Email_Payload_To_Agent')?['body']?['lastResponse'],\r\n                        '<<<ROUTING_START>>>'\r\n                      )\r\n                    ),\r\n                    '<<<ROUTING_END>>>'\r\n                  )\r\n                ),\r\n                'Folder='\r\n              )\r\n            ),\r\n            'SubCategory='\r\n          )\r\n        )\r\n      )\r\n    ),\r\n    'No Knowledge',\r\n    trim(\r\n      first(\r\n        split(\r\n          last(\r\n            split(\r\n              first(\r\n                split(\r\n                  last(\r\n                    split(\r\n                      outputs('Send_Email_Payload_To_Agent')?['body']?['lastResponse'],\r\n                      '<<<ROUTING_START>>>'\r\n                    )\r\n                  ),\r\n                  '<<<ROUTING_END>>>'\r\n                )\r\n              ),\r\n              'Category='\r\n            )\r\n          ),\r\n          'Sentiment='\r\n        )\r\n      )\r\n    )\r\n  )\r\n)\r\n",
+              "runAfter": {
+                "FolderValue": [
+                  "Succeeded"
+                ]
+              }
+            },
+            "SubCategoryValue": {
+              "type": "Compose",
+              "inputs": "@if(\r\n  or(\r\n    empty(outputs('Send_Email_Payload_To_Agent')?['body']?['lastResponse']),\r\n    not(contains(outputs('Send_Email_Payload_To_Agent')?['body']?['lastResponse'], '<<<ROUTING_START>>>'))\r\n  ),\r\n  'No Knowledge',\r\n  if(\r\n    equals(\r\n      trim(\r\n        first(\r\n          split(\r\n            last(\r\n              split(\r\n                first(\r\n                  split(\r\n                    last(\r\n                      split(\r\n                        outputs('Send_Email_Payload_To_Agent')?['body']?['lastResponse'],\r\n                        '<<<ROUTING_START>>>'\r\n                      )\r\n                    ),\r\n                    '<<<ROUTING_END>>>'\r\n                  )\r\n                ),\r\n                'SubCategory='\r\n              )\r\n            ),\r\n            'Sentiment='\r\n          )\r\n        )\r\n      ),\r\n      trim(\r\n        first(\r\n          split(\r\n            last(\r\n              split(\r\n                first(\r\n                  split(\r\n                    last(\r\n                      split(\r\n                        outputs('Send_Email_Payload_To_Agent')?['body']?['lastResponse'],\r\n                        '<<<ROUTING_START>>>'\r\n                      )\r\n                    ),\r\n                    '<<<ROUTING_END>>>'\r\n                  )\r\n                ),\r\n                'Category='\r\n              )\r\n            ),\r\n            'SubCategory='\r\n          )\r\n        )\r\n      )\r\n    ),\r\n    'No Knowledge',\r\n    trim(\r\n      first(\r\n        split(\r\n          last(\r\n            split(\r\n              first(\r\n                split(\r\n                  last(\r\n                    split(\r\n                      outputs('Send_Email_Payload_To_Agent')?['body']?['lastResponse'],\r\n                      '<<<ROUTING_START>>>'\r\n                    )\r\n                  ),\r\n                  '<<<ROUTING_END>>>'\r\n                )\r\n              ),\r\n              'SubCategory='\r\n            )\r\n          ),\r\n          'Sentiment='\r\n        )\r\n      )\r\n    )\r\n  )\r\n)\r\n",
+              "runAfter": {
+                "CategoryValue": [
+                  "Succeeded"
+                ]
+              }
+            },
+            "Run_a_prompt": {
+              "type": "OpenApiConnection",
+              "inputs": {
+                "parameters": {
+                  "recordId": "f55d0b5c-51a5-438e-93ce-46b6d0f884a3",
+                  "item/requestv2/Text_20input": "@outputs('Send_Email_Payload_To_Agent')?['body/lastResponse']"
+                },
+                "host": {
+                  "apiId": "providers/Microsoft.ProcessSimple/operationGroups/aibuilder",
+                  "operationId": "aibuilderpredict_customprompt",
+                  "connectionName": "shared_commondataserviceforapps"
+                }
+              },
+              "runAfter": {
+                "Send_Email_Payload_To_Agent": [
+                  "Succeeded"
+                ]
+              }
+            },
+            "Category_Management": {
+              "type": "If",
+              "expression": {
+                "or": [
+                  {
+                    "equals": [
+                      "@equals(outputs('CategoryValue'), 'No Knowledge')\r\n",
+                      true
+                    ]
+                  }
+                ]
+              },
+              "actions": {
+                "For_each_1": {
+                  "type": "Foreach",
+                  "foreach": "@triggerOutputs()?['body/value']",
+                  "actions": {
+                    "Assigns_No_Knowledge_-_Agent_Category": {
+                      "type": "OpenApiConnection",
+                      "inputs": {
+                        "parameters": {
+                          "messageId": "@item()?['id']",
+                          "category": "No Knowledge"
+                        },
+                        "host": {
+                          "apiId": "/providers/Microsoft.PowerApps/apis/shared_office365",
+                          "operationId": "AssignCategory",
+                          "connectionName": "shared_office365-1"
+                        }
+                      }
+                    }
+                  }
+                }
+              },
+              "else": {
+                "actions": {
+                  "For_each_3": {
+                    "type": "Foreach",
+                    "foreach": "@triggerOutputs()?['body/value']",
+                    "actions": {
+                      "Assigns_an_Outlook_category": {
+                        "type": "OpenApiConnection",
+                        "inputs": {
+                          "parameters": {
+                            "messageId": "@item()?['id']",
+                            "category": "@outputs('CategoryValue')"
+                          },
+                          "host": {
+                            "apiId": "/providers/Microsoft.PowerApps/apis/shared_office365",
+                            "operationId": "AssignCategory",
+                            "connectionName": "shared_office365-1"
+                          }
+                        }
+                      }
+                    }
+                  }
+                }
+              },
+              "runAfter": {
+                "Draft_an_email_message": [
+                  "Succeeded",
+                  "Failed",
+                  "Skipped",
+                  "TimedOut"
+                ]
+              }
+            },
+            "Folder_Management": {
+              "type": "If",
+              "expression": {
+                "or": [
+                  {
+                    "equals": [
+                      "@toLower(trim(string(coalesce(outputs('FolderValue'), ''))))",
+                      "NONE"
+                    ]
+                  },
+                  {
+                    "equals": [
+                      "@toLower(trim(string(coalesce(outputs('FolderValue'), ''))))",
+                      "AskHR"
+                    ]
+                  },
+                  {
+                    "equals": [
+                      "@toLower(trim(string(coalesce(outputs('FolderValue'), ''))))",
+                      "askhr"
+                    ]
+                  },
+                  {
+                    "contains": [
+                      "@toLower(trim(string(coalesce(outputs('FolderValue'), ''))))",
+                      "No Knowledge"
+                    ]
+                  },
+                  {
+                    "contains": [
+                      "@toLower(trim(string(coalesce(outputs('FolderValue'), ''))))",
+                      "no knowledge"
+                    ]
+                  }
+                ]
+              },
+              "actions": {
+                "Move_email_to_No_Knowledge_-_Agent": {
+                  "type": "OpenApiConnection",
+                  "inputs": {
+                    "parameters": {
+                      "messageId": "@item()?['id']",
+                      "folderPath": "Id::AAMkADk4ZWI5ZjZmLTVlMWItNDM2MS1iN2M0LTU1ZGM3ZWNiMjkzMQAuAAAAAADsRrASQ87HRab3wKWrFjgaAQAfg--4RzRISbjTQ8YLh1UeAAG3d9AqAAA=",
+                      "mailboxAddress": "AskHR@colibrigroup.com"
+                    },
+                    "host": {
+                      "apiId": "/providers/Microsoft.PowerApps/apis/shared_office365",
+                      "operationId": "MoveV2",
+                      "connectionName": "shared_office365-1"
+                    }
+                  },
+                  "metadata": {
+                    "Id::AAMkADk4ZWI5ZjZmLTVlMWItNDM2MS1iN2M0LTU1ZGM3ZWNiMjkzMQAuAAAAAADsRrASQ87HRab3wKWrFjgaAQAfg--4RzRISbjTQ8YLh1UeAAOo0TyGAAA=": "Agent - No Knowledge",
+                    "Id::AAMkADk4ZWI5ZjZmLTVlMWItNDM2MS1iN2M0LTU1ZGM3ZWNiMjkzMQAuAAAAAADsRrASQ87HRab3wKWrFjgaAQAfg--4RzRISbjTQ8YLh1UeAAG3d9AqAAA=": "Escalated"
+                  }
+                }
+              },
+              "else": {
+                "actions": {
+                  "Move_email_To_Folder": {
+                    "type": "OpenApiConnection",
+                    "inputs": {
+                      "parameters": {
+                        "messageId": "@item()?['id']",
+                        "folderPath": "@outputs('FolderValue')\r\n",
+                        "mailboxAddress": "AskHR@colibrigroup.com"
+                      },
+                      "host": {
+                        "apiId": "/providers/Microsoft.PowerApps/apis/shared_office365",
+                        "operationId": "MoveV2",
+                        "connectionName": "shared_office365-1"
+                      }
+                    }
+                  }
+                }
+              },
+              "runAfter": {
+                "SubCategory_Management": [
+                  "Succeeded",
+                  "TimedOut",
+                  "Skipped",
+                  "Failed"
+                ]
+              }
+            },
+            "Create_item": {
+              "type": "OpenApiConnection",
+              "inputs": {
+                "parameters": {
+                  "dataset": "https://mckissock.sharepoint.com/sites/SaaSOperations",
+                  "table": "7132c43e-808b-4346-bb12-9f48d84644fe",
+                  "item/Title": "@substring(coalesce(string(item()?['subject']), ''), 0, min(250, length(coalesce(string(item()?['subject']), ''))))\r\n",
+                  "item/ReceivedDate": "@item()?['receivedDateTime']",
+                  "item/Category": "@outputs('CategoryValue')",
+                  "item/SubCategory": "@outputs('SubCategoryValue')",
+                  "item/Sentiment": "@outputs('SentimentValue')",
+                  "item/Folder": "@outputs('FolderValue')",
+                  "item/From": "@coalesce(string(item()?['from']), '')\r\n",
+                  "item/To": "@if(\r\n  equals(length(trim(coalesce(string(item()?['toRecipients']), ''))), 0),\r\n  '',\r\n  substring(\r\n    trim(coalesce(string(item()?['toRecipients']), '')),\r\n    0,\r\n    min(200, length(trim(coalesce(string(item()?['toRecipients']), ''))))\r\n  )\r\n)\r\n",
+                  "item/EmailBody": "@outputs('ReplyText')\r\n",
+                  "item/MessageID": "@item()?['id']",
+                  "item/{ContentType}/Id": "0x0100282A1B3959313E4F98B6B9DCA4B8585200FC9F17FFE0E021489BD305CFE27B713D"
+                },
+                "host": {
+                  "apiId": "/providers/Microsoft.PowerApps/apis/shared_sharepointonline",
+                  "operationId": "PostItem",
+                  "connectionName": "shared_sharepointonline-1"
+                }
+              },
+              "runAfter": {
+                "Folder_Management": [
+                  "Succeeded",
+                  "TimedOut",
+                  "Skipped",
+                  "Failed"
+                ]
+              }
+            },
+            "SubCategory_Management": {
+              "type": "If",
+              "expression": {
+                "or": [
+                  {
+                    "equals": [
+                      "@equals(outputs('SubCategoryValue'), 'No Knowledge')\r\n",
+                      true
+                    ]
+                  }
+                ]
+              },
+              "actions": {},
+              "else": {
+                "actions": {
+                  "For_each_4": {
+                    "type": "Foreach",
+                    "foreach": "@triggerOutputs()?['body/value']",
+                    "actions": {
+                      "Assigns_an_Outlook_SubCategory": {
+                        "type": "OpenApiConnection",
+                        "inputs": {
+                          "parameters": {
+                            "messageId": "@item()?['id']",
+                            "category": "@outputs('SubCategoryValue')"
+                          },
+                          "host": {
+                            "apiId": "/providers/Microsoft.PowerApps/apis/shared_office365",
+                            "operationId": "AssignCategory",
+                            "connectionName": "shared_office365-1"
+                          }
+                        }
+                      }
+                    }
+                  }
+                }
+              },
+              "runAfter": {
+                "Category_Management": [
+                  "Succeeded",
+                  "TimedOut",
+                  "Skipped",
+                  "Failed"
+                ]
+              }
+            },
+            "Draft_an_email_message": {
+              "type": "OpenApiConnection",
+              "inputs": {
+                "parameters": {
+                  "draftMessage/To": "@item()?['from']",
+                  "draftMessage/Subject": "@item()?['subject']",
+                  "draftMessage/Body": "<div style=\"font-family: Aptos, Calibri, sans-serif; font-size: 16px; color: #000000;\">\n\n@{replace(\r\n  replace(\r\n    replace(\r\n      coalesce(outputs('Run_a_prompt')?['body/responsev2/predictionOutput/text'], ''),\r\n      '\\r\\n',\r\n      '<br/>'\r\n    ),\r\n    '\\n',\r\n    '<br/>'\r\n  ),\r\n  '\\r',\r\n  '<br/>'\r\n)\r\n}\n\n  </div>\n\n  <br>\n\n  <hr style=\"border: 0; border-top: 1px solid #C8C8C8; margin: 18px 0;\">\n\n  <br>\n\n  <p class=\"editor-paragraph\" style=\"font-family: Aptos, Calibri, sans-serif; font-size: 16px; color: #000000; margin:0;\">\n    <strong>From:</strong>\n    <span style=\"font-family: Aptos, Calibri, sans-serif; font-size: 16px; color: #000000;\">@{coalesce(string(item()?['from']), '')}</span><br>\n    <strong>Sent:</strong>\n    <span style=\"font-family: Aptos, Calibri, sans-serif; font-size: 16px; color: #000000;\">@{coalesce(string(item()?['receivedDateTime']), '')}</span><br>\n    <strong>To:</strong>\n    <span style=\"font-family: Aptos, Calibri, sans-serif; font-size: 16px; color: #000000;\">@{coalesce(string(item()?['toRecipients']), '')}</span><br>\n    <strong>Cc:</strong>\n    <span style=\"font-family: Aptos, Calibri, sans-serif; font-size: 16px; color: #000000;\">@{coalesce(string(item()?['ccRecipients']), '')}</span><br>\n    <strong>Subject:</strong>\n    <span style=\"font-family: Aptos, Calibri, sans-serif; font-size: 16px; color: #000000;\">@{coalesce(string(item()?['subject']), '')}</span>\n  </p>\n\n  <br>\n\n  <div style=\"font-family: Aptos, Calibri, sans-serif; font-size: 16px; color: #000000;\">\n    @{replace(replace(replace(coalesce(string(item()?['body']), item()?['bodyPreview'], ''), '\\r\\n', '<br/>'), '\\n', '<br/>'), '\\r', '<br/>')}\n  </div>\n\n",
+                  "draftMessage/From": "AskHR@colibrigroup.com",
+                  "draftMessage/Cc": "@items('For_each')?['ccRecipients']",
+                  "draftMessage/Importance": "Normal",
+                  "messageId": "@items('For_each')?['id']"
+                },
+                "host": {
+                  "apiId": "/providers/Microsoft.PowerApps/apis/shared_office365",
+                  "operationId": "DraftEmail",
+                  "connectionName": "shared_office365"
+                }
+              },
+              "runAfter": {
+                "SentimentValue": [
+                  "Succeeded"
+                ]
+              },
+              "metadata": {
+                "operationMetadataId": "b2bf8286-3065-457b-8bc8-f4f497d0eeca"
+              }
+            },
+            "Parse_JSON": {
+              "type": "ParseJson",
+              "inputs": {
+                "content": "@json(\r\n  coalesce(\r\n    outputs('Process_Email_Payload')?['body/responsev2/predictionOutput/text'],\r\n    '{}'\r\n  )\r\n)\r\n",
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "content": {
+                      "type": [
+                        "object",
+                        "null"
+                      ],
+                      "properties": {
+                        "messageId": {
+                          "type": [
+                            "string",
+                            "null"
+                          ]
+                        },
+                        "conversationId": {
+                          "type": [
+                            "string",
+                            "null"
+                          ]
+                        },
+                        "internetMessageId": {
+                          "type": [
+                            "string",
+                            "null"
+                          ]
+                        },
+                        "sender": {
+                          "type": [
+                            "string",
+                            "null"
+                          ]
+                        },
+                        "sender_name": {
+                          "type": [
+                            "string",
+                            "null"
+                          ]
+                        },
+                        "recipient": {
+                          "type": [
+                            "string",
+                            "null"
+                          ]
+                        },
+                        "toRecipients": {
+                          "type": [
+                            "string",
+                            "null"
+                          ]
+                        },
+                        "ccRecipients": {
+                          "type": [
+                            "string",
+                            "null"
+                          ]
+                        },
+                        "replyTo": {
+                          "type": [
+                            "string",
+                            "null"
+                          ]
+                        },
+                        "subject": {
+                          "type": [
+                            "string",
+                            "null"
+                          ]
+                        },
+                        "receivedDate": {
+                          "type": [
+                            "string",
+                            "null"
+                          ]
+                        },
+                        "hasAttachments": {
+                          "type": [
+                            "string",
+                            "null"
+                          ]
+                        },
+                        "summary": {
+                          "type": [
+                            "string",
+                            "null"
+                          ]
+                        },
+                        "intent": {
+                          "type": [
+                            "string",
+                            "null"
+                          ]
+                        },
+                        "action_items": {
+                          "type": [
+                            "array",
+                            "null"
+                          ],
+                          "items": {
+                            "type": [
+                              "object",
+                              "null"
+                            ],
+                            "properties": {
+                              "item": {
+                                "type": [
+                                  "string",
+                                  "null"
+                                ]
+                              }
+                            },
+                            "required": []
+                          }
+                        },
+                        "keywords": {
+                          "type": [
+                            "array",
+                            "null"
+                          ],
+                          "items": {
+                            "type": [
+                              "object",
+                              "null"
+                            ],
+                            "properties": {
+                              "item": {
+                                "type": [
+                                  "string",
+                                  "null"
+                                ]
+                              }
+                            },
+                            "required": []
+                          }
+                        },
+                        "urgency": {
+                          "type": [
+                            "string",
+                            "null"
+                          ]
+                        },
+                        "sentiment": {
+                          "type": [
+                            "string",
+                            "null"
+                          ]
+                        },
+                        "previous_message_context": {
+                          "type": [
+                            "string",
+                            "null"
+                          ]
+                        },
+                        "raw_text": {
+                          "type": [
+                            "string",
+                            "null"
+                          ]
+                        }
+                      },
+                      "required": []
+                    },
+                    "schema": {
+                      "type": [
+                        "object",
+                        "null"
+                      ],
+                      "properties": {},
+                      "required": []
+                    }
+                  },
+                  "required": []
+                }
+              },
+              "runAfter": {
+                "Process_Email_Payload": [
+                  "Succeeded"
+                ]
+              }
+            },
+            "Process_Email_Payload": {
+              "type": "OpenApiConnection",
+              "inputs": {
+                "parameters": {
+                  "recordId": "45332cdb-0610-47ab-8156-51e004cf6c8d",
+                  "item/requestv2/Email_20Payload": "@json(concat(\r\n  '{',\r\n  '\"messageId\":\"', coalesce(string(item()?['id']), ''), '\",',\r\n  '\"conversationId\":\"', coalesce(string(item()?['conversationId']), ''), '\",',\r\n  '\"internetMessageId\":\"', coalesce(string(item()?['internetMessageId']), ''), '\",',\r\n  '\"receivedTime\":\"', coalesce(string(item()?['receivedDateTime']), ''), '\",',\r\n  '\"subject\":\"', replace(replace(replace(coalesce(string(item()?['subject']), ''), '\"', '\\\"'), '\\r', ' '), '\\n', ' '), '\",',\r\n  '\"from\":\"', replace(replace(replace(coalesce(string(item()?['from']), ''), '\"', '\\\"'), '\\r', ' '), '\\n', ' '), '\",',\r\n  '\"toRecipients\":\"', replace(replace(replace(coalesce(string(item()?['toRecipients']), ''), '\"', '\\\"'), '\\r', ' '), '\\n', ' '), '\",',\r\n  '\"ccRecipients\":\"', replace(replace(replace(coalesce(string(item()?['ccRecipients']), ''), '\"', '\\\"'), '\\r', ' '), '\\n', ' '), '\",',\r\n  '\"body\":\"', replace(\r\n    replace(\r\n      replace(\r\n        substring(\r\n          coalesce(string(item()?['body']), ''),\r\n          0,\r\n          min(12000, length(coalesce(string(item()?['body']), '')))\r\n        ),\r\n        '\"','\\\"'\r\n      ),\r\n      '\\r',' '\r\n    ),\r\n    '\\n',' '\r\n  ), '\"',\r\n  '}'\r\n))\r\n"
+                },
+                "host": {
+                  "apiId": "providers/Microsoft.ProcessSimple/operationGroups/aibuilder",
+                  "operationId": "aibuilderpredict_customprompt",
+                  "connectionName": "shared_commondataserviceforapps"
+                }
+              }
+            },
+            "SentimentValue": {
+              "type": "Compose",
+              "inputs": "@if(\r\n  or(\r\n    empty(outputs('Send_Email_Payload_To_Agent')?['body']?['lastResponse']),\r\n    not(contains(outputs('Send_Email_Payload_To_Agent')?['body']?['lastResponse'], '<<<ROUTING_START>>>'))\r\n  ),\r\n  'neutral',\r\n  trim(\r\n    last(\r\n      split(\r\n        first(\r\n          split(\r\n            last(\r\n              split(\r\n                outputs('Send_Email_Payload_To_Agent')?['body']?['lastResponse'],\r\n                '<<<ROUTING_START>>>'\r\n              )\r\n            ),\r\n            '<<<ROUTING_END>>>'\r\n          )\r\n        ),\r\n        'Sentiment='\r\n      )\r\n    )\r\n  )\r\n)\r\n",
+              "runAfter": {
+                "SubCategoryValue": [
+                  "Succeeded",
+                  "TimedOut",
+                  "Skipped",
+                  "Failed"
+                ]
+              }
+            }
+          },
+          "runAfter": {},
+          "metadata": {
+            "operationMetadataId": "a1b8d7b1-705b-45dd-86b5-152b12bd5ef0"
+          }
+        }
+      },
+      "description": "Trigger your agent with certain message upon event: When a new email arrives (V3)."
+    },
+    "templateName": null
+  },
+  "schemaVersion": "1.0.0.0"
+}

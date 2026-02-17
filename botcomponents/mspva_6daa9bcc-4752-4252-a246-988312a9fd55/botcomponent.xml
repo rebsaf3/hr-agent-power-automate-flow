@@ -1,0 +1,15 @@
+<botcomponent schemaname="mspva_6daa9bcc-4752-4252-a246-988312a9fd55">
+  <category>Testing</category>
+  <componenttype>19</componenttype>
+  <description>I received an email about benefits enrollment—can you clarify what I need to do?</description>
+  <iscustomizable>0</iscustomizable>
+  <name>I received an email about benefits enrollment—can you clarify what I need to do?</name>
+  <parentbotcomponentid>
+    <schemaname>mspva_0f418975-e7f0-48b8-8399-51a42cc81d55</schemaname>
+  </parentbotcomponentid>
+  <parentbotid>
+    <schemaname>cr879_agent5BK6RB</schemaname>
+  </parentbotid>
+  <statecode>0</statecode>
+  <statuscode>1</statuscode>
+</botcomponent>

@@ -1,0 +1,15 @@
+kind: TaskDialog
+inputs:
+  - kind: AutomaticTaskInput
+    propertyName: Text_20input
+    name: Text input
+    description: Paste the normalized email payload for the newest AskHR message. Include the key fields needed to draft a reply, such as subject, from, bodyPreview, and any identifiers. The tool will use this payload as the only input to generate the reply body text plus the routing line (Folder, Category, SubCategory).
+    shouldPromptUser: true
+
+modelDisplayName: AskHR - Draft Reply Body
+modelDescription: Drafts the reply body for the newest inbox email using only approved SharePoint content retrieved from linked resources. Do not invent policy. If approved content does not directly answer, output the No Knowledge Found reply body.
+action:
+  kind: InvokeAIBuilderModelTaskAction
+  aIModelId: f55d0b5c-51a5-438e-93ce-46b6d0f884a3
+
+outputMode: All

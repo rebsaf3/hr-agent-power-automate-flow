@@ -1,0 +1,6 @@
+kind: KnowledgeSourceConfiguration
+source:
+  kind: SharePointSearchSource
+  triggerCondition: true
+  site: https://mckissock.sharepoint.com/sites/OneColibri/SiteAssets
+  additionalSearchTerms:

@@ -1,0 +1,14 @@
+<botcomponent_connectionreferenceset>
+  <botcomponent_connectionreference botcomponentid.schemaname="cr879_agent5BK6RB.action.SharePoint-Getfilecontentusingpath" connectionreferenceid.connectionreferencelogicalname="cr879_agent5BK6RB.shared_sharepointonline.82a74eceac0f4196967bea9441578b5d">
+    <iscustomizable>1</iscustomizable>
+  </botcomponent_connectionreference>
+  <botcomponent_connectionreference botcomponentid.schemaname="cr879_agent5BK6RB.action.SharePoint-Getfileproperties" connectionreferenceid.connectionreferencelogicalname="cr879_agent5BK6RB.shared_sharepointonline.82a74eceac0f4196967bea9441578b5d">
+    <iscustomizable>1</iscustomizable>
+  </botcomponent_connectionreference>
+  <botcomponent_connectionreference botcomponentid.schemaname="cr879_agent5BK6RB.action.SharePoint-Getitem" connectionreferenceid.connectionreferencelogicalname="cr879_agent5BK6RB.shared_sharepointonline.82a74eceac0f4196967bea9441578b5d">
+    <iscustomizable>1</iscustomizable>
+  </botcomponent_connectionreference>
+  <botcomponent_connectionreference botcomponentid.schemaname="cr879_agent5BK6RB.action.SharePoint-Getitems" connectionreferenceid.connectionreferencelogicalname="cr879_agent5BK6RB.shared_sharepointonline.82a74eceac0f4196967bea9441578b5d">
+    <iscustomizable>1</iscustomizable>
+  </botcomponent_connectionreference>
+</botcomponent_connectionreferenceset>

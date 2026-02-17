@@ -1,0 +1,15 @@
+<botcomponent schemaname="mspva_032ecdd7-d18b-4f81-ba70-5b1ac19f1030">
+  <category>Testing</category>
+  <componenttype>19</componenttype>
+  <description>What should I say to someone asking about the process for requesting unpaid leave?</description>
+  <iscustomizable>0</iscustomizable>
+  <name>What should I say to someone asking about the process for requesting unpaid leave?</name>
+  <parentbotcomponentid>
+    <schemaname>mspva_704df035-5e68-476a-9fe9-ac144b86426e</schemaname>
+  </parentbotcomponentid>
+  <parentbotid>
+    <schemaname>cr879_agent5BK6RB</schemaname>
+  </parentbotid>
+  <statecode>0</statecode>
+  <statuscode>1</statuscode>
+</botcomponent>

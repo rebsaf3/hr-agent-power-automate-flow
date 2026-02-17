@@ -1,0 +1,15 @@
+<botcomponent schemaname="mspva_e69cf2d6-ca6b-4070-a40c-9094d0e02bb4">
+  <category>Testing</category>
+  <componenttype>19</componenttype>
+  <description>How do I respond to a question about the company’s dress code policy?</description>
+  <iscustomizable>0</iscustomizable>
+  <name>How do I respond to a question about the company’s dress code policy?</name>
+  <parentbotcomponentid>
+    <schemaname>mspva_d9354fec-7989-4ddc-9579-84ea9345a0c8</schemaname>
+  </parentbotcomponentid>
+  <parentbotid>
+    <schemaname>cr879_agent5BK6RB</schemaname>
+  </parentbotid>
+  <statecode>0</statecode>
+  <statuscode>1</statuscode>
+</botcomponent>

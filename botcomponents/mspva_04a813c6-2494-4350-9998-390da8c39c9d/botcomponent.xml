@@ -1,0 +1,15 @@
+<botcomponent schemaname="mspva_04a813c6-2494-4350-9998-390da8c39c9d">
+  <category>Testing</category>
+  <componenttype>19</componenttype>
+  <description>How do I request a copy of my termination letter?</description>
+  <iscustomizable>0</iscustomizable>
+  <name>How do I request a copy of my termination letter?</name>
+  <parentbotcomponentid>
+    <schemaname>mspva_1fe0c45b-d77f-4894-a7ec-4e284cb8611d</schemaname>
+  </parentbotcomponentid>
+  <parentbotid>
+    <schemaname>cr879_agent5BK6RB</schemaname>
+  </parentbotid>
+  <statecode>0</statecode>
+  <statuscode>1</statuscode>
+</botcomponent>

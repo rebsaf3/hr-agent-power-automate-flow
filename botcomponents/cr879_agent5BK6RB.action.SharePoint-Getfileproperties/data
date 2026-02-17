@@ -1,0 +1,35 @@
+kind: TaskDialog
+inputs:
+  - kind: ManualTaskInput
+    propertyName: dataset
+    value: https://mckissock.sharepoint.com/sites/OneColibri
+
+  - kind: AutomaticTaskInput
+    propertyName: table
+
+modelDisplayName: HR Sharepoint Fetch File Properties
+modelDescription: Normalization step for approved content pointers. Use this tool when a glossary pointer is not a clean server relative path. The input may be a server relative path starting with /sites/, a full SharePoint URL, or a SharePoint sharing link that contains :/ such as /.b:/ or /.f:/. Return properties that help derive a valid server relative path for downstream content retrieval. Output any available server relative path as plain text.
+outputs:
+  - propertyName: dynamicProperties
+    name: dynamicProperties
+    description: |-
+      Return at least these as plain text when available.
+      ResolvedPath, a server relative path that starts with /sites/
+      FileIdentifier, the SharePoint file identifier used by Get file content
+      If neither can be produced, return not found.
+
+action:
+  kind: InvokeConnectorTaskAction
+  connectionReference: cr879_agent5BK6RB.shared_sharepointonline.82a74eceac0f4196967bea9441578b5d
+  connectionProperties:
+    mode: Invoker
+
+  operationId: GetFileItem
+  dynamicOutputSchema:
+    kind: Record
+    properties:
+      dynamicProperties:
+        order: 0
+        type: Any
+
+outputMode: All

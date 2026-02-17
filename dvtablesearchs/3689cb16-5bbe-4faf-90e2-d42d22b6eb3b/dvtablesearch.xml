@@ -1,0 +1,29 @@
+<dvtablesearch dvtablesearchid="3689cb16-5bbe-4faf-90e2-d42d22b6eb3b">
+  <connectionreference>
+    <connectionreferencelogicalname>cr879_agent5BK6RB.cr._WdiKNl3</connectionreferencelogicalname>
+  </connectionreference>
+  <iscustomizable>0</iscustomizable>
+  <knowledgeconfig>{
+  "$kind": "IngestionBasedGraphSearchConfiguration",
+  "driveItems": [
+    {
+      "$kind": "GraphDriveItemSyncDetails",
+      "displayName": "AskHR_Glossary",
+      "webUrl": "https://mckissock.sharepoint.com/sites/SaaSOperations/Lists/AskHR_Glossary",
+      "driveId": "",
+      "itemId": "",
+      "sharepointIds": {
+        "$kind": "SharepointIds",
+        "webId": "cb51ae85-2966-424e-aaad-4b1aadc83b20",
+        "listId": "09bfc9c9-3404-44d3-bc0f-809d4a4c06e6",
+        "siteId": "55dec030-027e-40e2-aa52-947d760fbf1a",
+        "siteUrl": "https://mckissock.sharepoint.com/sites/SaaSOperations"
+      }
+    }
+  ]
+}</knowledgeconfig>
+  <name>AskHR_Glossary_0IdJ3sTb9egxTH7Z37l03</name>
+  <searchtype>1</searchtype>
+  <statecode>0</statecode>
+  <statuscode>1</statuscode>
+</dvtablesearch>

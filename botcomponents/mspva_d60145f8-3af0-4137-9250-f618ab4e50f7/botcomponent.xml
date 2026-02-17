@@ -1,0 +1,15 @@
+<botcomponent schemaname="mspva_d60145f8-3af0-4137-9250-f618ab4e50f7">
+  <category>Testing</category>
+  <componenttype>19</componenttype>
+  <description>Can you explain how to access my benefits portal?</description>
+  <iscustomizable>0</iscustomizable>
+  <name>Can you explain how to access my benefits portal?</name>
+  <parentbotcomponentid>
+    <schemaname>mspva_0f418975-e7f0-48b8-8399-51a42cc81d55</schemaname>
+  </parentbotcomponentid>
+  <parentbotid>
+    <schemaname>cr879_agent5BK6RB</schemaname>
+  </parentbotid>
+  <statecode>0</statecode>
+  <statuscode>1</statuscode>
+</botcomponent>

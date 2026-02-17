@@ -1,0 +1,15 @@
+<botcomponent schemaname="mspva_13aca495-12c3-4cf3-98e1-06bb3150e4c7">
+  <category>Testing</category>
+  <componenttype>19</componenttype>
+  <description>Can you help me understand the process for requesting a promotion?</description>
+  <iscustomizable>0</iscustomizable>
+  <name>Can you help me understand the process for requesting a promotion?</name>
+  <parentbotcomponentid>
+    <schemaname>mspva_1fe0c45b-d77f-4894-a7ec-4e284cb8611d</schemaname>
+  </parentbotcomponentid>
+  <parentbotid>
+    <schemaname>cr879_agent5BK6RB</schemaname>
+  </parentbotid>
+  <statecode>0</statecode>
+  <statuscode>1</statuscode>
+</botcomponent>

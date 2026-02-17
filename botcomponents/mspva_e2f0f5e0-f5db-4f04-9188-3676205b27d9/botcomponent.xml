@@ -1,0 +1,15 @@
+<botcomponent schemaname="mspva_e2f0f5e0-f5db-4f04-9188-3676205b27d9">
+  <category>Testing</category>
+  <componenttype>19</componenttype>
+  <description>How do I respond to a question about the company’s policy on remote onboarding?</description>
+  <iscustomizable>0</iscustomizable>
+  <name>How do I respond to a question about the company’s policy on remote onboarding?</name>
+  <parentbotcomponentid>
+    <schemaname>mspva_704df035-5e68-476a-9fe9-ac144b86426e</schemaname>
+  </parentbotcomponentid>
+  <parentbotid>
+    <schemaname>cr879_agent5BK6RB</schemaname>
+  </parentbotid>
+  <statecode>0</statecode>
+  <statuscode>1</statuscode>
+</botcomponent>

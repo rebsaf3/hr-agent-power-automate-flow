@@ -1,0 +1,15 @@
+<botcomponent schemaname="mspva_41c836a7-a142-4727-af56-4cd6273664a7">
+  <category>Testing</category>
+  <componenttype>19</componenttype>
+  <description>Can you tell me how much paid time off I have left?</description>
+  <iscustomizable>0</iscustomizable>
+  <name>Can you tell me how much paid time off I have left?</name>
+  <parentbotcomponentid>
+    <schemaname>mspva_1fe0c45b-d77f-4894-a7ec-4e284cb8611d</schemaname>
+  </parentbotcomponentid>
+  <parentbotid>
+    <schemaname>cr879_agent5BK6RB</schemaname>
+  </parentbotid>
+  <statecode>0</statecode>
+  <statuscode>1</statuscode>
+</botcomponent>

@@ -1,0 +1,15 @@
+<botcomponent schemaname="mspva_39b531d3-d7e6-42bd-9dad-619dab57ab79">
+  <category>Testing</category>
+  <componenttype>19</componenttype>
+  <description>How do I handle an email about updating marital status in HR records?</description>
+  <iscustomizable>0</iscustomizable>
+  <name>How do I handle an email about updating marital status in HR records?</name>
+  <parentbotcomponentid>
+    <schemaname>mspva_d9354fec-7989-4ddc-9579-84ea9345a0c8</schemaname>
+  </parentbotcomponentid>
+  <parentbotid>
+    <schemaname>cr879_agent5BK6RB</schemaname>
+  </parentbotid>
+  <statecode>0</statecode>
+  <statuscode>1</statuscode>
+</botcomponent>

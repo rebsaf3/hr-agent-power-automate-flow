@@ -1,0 +1,15 @@
+<botcomponent schemaname="mspva_b632465c-67f3-45d4-bdc8-2cdc50f5c0e8">
+  <category>Testing</category>
+  <componenttype>19</componenttype>
+  <description>Where can I find guidelines for dress code?</description>
+  <iscustomizable>0</iscustomizable>
+  <name>Where can I find guidelines for dress code?</name>
+  <parentbotcomponentid>
+    <schemaname>mspva_1fe0c45b-d77f-4894-a7ec-4e284cb8611d</schemaname>
+  </parentbotcomponentid>
+  <parentbotid>
+    <schemaname>cr879_agent5BK6RB</schemaname>
+  </parentbotid>
+  <statecode>0</statecode>
+  <statuscode>1</statuscode>
+</botcomponent>

@@ -1,0 +1,10 @@
+<botcomponent schemaname="cr879_agent5BK6RB.GlobalVariableComponent.BodyPreview">
+  <componenttype>12</componenttype>
+  <iscustomizable>0</iscustomizable>
+  <name>BodyPreview</name>
+  <parentbotid>
+    <schemaname>cr879_agent5BK6RB</schemaname>
+  </parentbotid>
+  <statecode>0</statecode>
+  <statuscode>1</statuscode>
+</botcomponent>

@@ -1,0 +1,15 @@
+<botcomponent schemaname="mspva_a1369a04-1b03-45ba-9a5f-c89ae171b78e">
+  <category>Testing</category>
+  <componenttype>19</componenttype>
+  <description>I have a question about my health insurance coverage—can you help?</description>
+  <iscustomizable>0</iscustomizable>
+  <name>I have a question about my health insurance coverage—can you help?</name>
+  <parentbotcomponentid>
+    <schemaname>mspva_0f418975-e7f0-48b8-8399-51a42cc81d55</schemaname>
+  </parentbotcomponentid>
+  <parentbotid>
+    <schemaname>cr879_agent5BK6RB</schemaname>
+  </parentbotid>
+  <statecode>0</statecode>
+  <statuscode>1</statuscode>
+</botcomponent>

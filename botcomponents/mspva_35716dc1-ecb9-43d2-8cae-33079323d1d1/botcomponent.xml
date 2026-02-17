@@ -1,0 +1,15 @@
+<botcomponent schemaname="mspva_35716dc1-ecb9-43d2-8cae-33079323d1d1">
+  <category>Testing</category>
+  <componenttype>19</componenttype>
+  <description>How do I handle an email about transferring to a different department?</description>
+  <iscustomizable>0</iscustomizable>
+  <name>How do I handle an email about transferring to a different department?</name>
+  <parentbotcomponentid>
+    <schemaname>mspva_d9354fec-7989-4ddc-9579-84ea9345a0c8</schemaname>
+  </parentbotcomponentid>
+  <parentbotid>
+    <schemaname>cr879_agent5BK6RB</schemaname>
+  </parentbotid>
+  <statecode>0</statecode>
+  <statuscode>1</statuscode>
+</botcomponent>

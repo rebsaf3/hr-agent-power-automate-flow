@@ -1,0 +1,15 @@
+<botcomponent schemaname="mspva_973c0f70-1289-4316-a6c1-4b4d3b242b32">
+  <category>Testing</category>
+  <componenttype>19</componenttype>
+  <description>How do I submit a request for a salary verification letter?</description>
+  <iscustomizable>0</iscustomizable>
+  <name>How do I submit a request for a salary verification letter?</name>
+  <parentbotcomponentid>
+    <schemaname>mspva_1fe0c45b-d77f-4894-a7ec-4e284cb8611d</schemaname>
+  </parentbotcomponentid>
+  <parentbotid>
+    <schemaname>cr879_agent5BK6RB</schemaname>
+  </parentbotid>
+  <statecode>0</statecode>
+  <statuscode>1</statuscode>
+</botcomponent>

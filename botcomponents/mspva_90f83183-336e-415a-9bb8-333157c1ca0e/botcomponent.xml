@@ -1,0 +1,15 @@
+<botcomponent schemaname="mspva_90f83183-336e-415a-9bb8-333157c1ca0e">
+  <category>Testing</category>
+  <componenttype>19</componenttype>
+  <description>What is the recommended response to an inquiry about workplace accessibility options?</description>
+  <iscustomizable>0</iscustomizable>
+  <name>What is the recommended response to an inquiry about workplace accessibility options?</name>
+  <parentbotcomponentid>
+    <schemaname>mspva_704df035-5e68-476a-9fe9-ac144b86426e</schemaname>
+  </parentbotcomponentid>
+  <parentbotid>
+    <schemaname>cr879_agent5BK6RB</schemaname>
+  </parentbotid>
+  <statecode>0</statecode>
+  <statuscode>1</statuscode>
+</botcomponent>

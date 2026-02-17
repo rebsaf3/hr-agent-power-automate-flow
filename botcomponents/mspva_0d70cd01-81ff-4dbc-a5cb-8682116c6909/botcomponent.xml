@@ -1,0 +1,15 @@
+<botcomponent schemaname="mspva_0d70cd01-81ff-4dbc-a5cb-8682116c6909">
+  <category>Testing</category>
+  <componenttype>19</componenttype>
+  <description>Can you provide information about the company's remote work policy?</description>
+  <iscustomizable>0</iscustomizable>
+  <name>Can you provide information about the company's remote work policy?</name>
+  <parentbotcomponentid>
+    <schemaname>mspva_0f418975-e7f0-48b8-8399-51a42cc81d55</schemaname>
+  </parentbotcomponentid>
+  <parentbotid>
+    <schemaname>cr879_agent5BK6RB</schemaname>
+  </parentbotid>
+  <statecode>0</statecode>
+  <statuscode>1</statuscode>
+</botcomponent>

@@ -1,0 +1,190 @@
+<ImportExportXml xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" OrganizationVersion="9.2.26012.156" OrganizationSchemaType="Standard" CRMServerServiceabilityVersion="9.2.26012.00156">
+  <Entities></Entities>
+  <Roles></Roles>
+  <Workflows>
+    <Workflow WorkflowId="{442d25f1-4dd9-f011-8544-7ced8d2237f5}" Name="AskHR - Inbox Processing" Description="Trigger your agent with certain message upon event: When a new email arrives (V3).">
+      <JsonFileName>/Workflows/AskHR-InboxProcessing-442D25F1-4DD9-F011-8544-7CED8D2237F5.json</JsonFileName>
+      <Type>1</Type>
+      <Subprocess>0</Subprocess>
+      <Category>5</Category>
+      <Mode>0</Mode>
+      <Scope>4</Scope>
+      <OnDemand>0</OnDemand>
+      <TriggerOnCreate>0</TriggerOnCreate>
+      <TriggerOnDelete>0</TriggerOnDelete>
+      <AsyncAutodelete>0</AsyncAutodelete>
+      <SyncWorkflowLogOnFailure>0</SyncWorkflowLogOnFailure>
+      <StateCode>1</StateCode>
+      <StatusCode>2</StatusCode>
+      <RunAs>1</RunAs>
+      <IsTransacted>1</IsTransacted>
+      <IntroducedVersion>1.0.0.0</IntroducedVersion>
+      <IsCustomizable>1</IsCustomizable>
+      <RendererObjectTypeCode>0</RendererObjectTypeCode>
+      <BusinessProcessType>0</BusinessProcessType>
+      <IsCustomProcessingStepAllowedForOtherPublishers>1</IsCustomProcessingStepAllowedForOtherPublishers>
+      <ModernFlowType>0</ModernFlowType>
+      <PrimaryEntity>none</PrimaryEntity>
+      <LocalizedNames>
+        <LocalizedName languagecode="1033" description="AskHR - Inbox Processing" />
+      </LocalizedNames>
+      <Descriptions>
+        <Description languagecode="1033" description="Trigger your agent with certain message upon event: When a new email arrives (V3)." />
+      </Descriptions>
+    </Workflow>
+  </Workflows>
+  <FieldSecurityProfiles></FieldSecurityProfiles>
+  <Templates />
+  <EntityMaps />
+  <EntityRelationships />
+  <OrganizationSettings />
+  <optionsets />
+  <CustomControls />
+  <EntityDataProviders />
+  <AIModels>
+    <AIModel>
+      <msdyn_aimodelid>{f55d0b5c-51a5-438e-93ce-46b6d0f884a3}</msdyn_aimodelid>
+      <msdyn_name>AskHR - Draft Reply Body</msdyn_name>
+      <msdyn_templateid>{edfdb190-3791-45d8-9a6c-8f90a37c278a}</msdyn_templateid>
+      <statecode>1</statecode>
+      <statuscode>1</statuscode>
+      <IsCustomizable>1</IsCustomizable>
+      <msdyn_activerunconfigurationid>{d8078f79-fdcb-4a65-b384-4ebfc8a510d8}</msdyn_activerunconfigurationid>
+      <AIConfigurations>
+        <AIConfiguration>
+          <msdyn_aiconfigurationid>{d8078f79-fdcb-4a65-b384-4ebfc8a510d8}</msdyn_aiconfigurationid>
+          <msdyn_customconfiguration>{"version":"GptDynamicPrompt-2","prompt":[{"type":"literal","text":"Convert the following plain text into an Outlook-ready HTML email body.\r\n\r\nRequirements\r\nReturn ONLY the HTML body fragment. Do not include &lt;html&gt;, &lt;head&gt;, or &lt;body&gt; tags.\r\nUse only safe Outlook markup: &lt;div&gt;, &lt;p&gt;, &lt;br&gt;, &lt;strong&gt;, &lt;ul&gt;, &lt;ol&gt;, &lt;li&gt;, &lt;a&gt;.\r\nNo tables. No external CSS. Minimal inline styling only if needed.\r\nPreserve the meaning exactly. Do not add new facts, promises, or policy language.\r\nDo not add citations, bracketed references, footnotes, or placeholders.\r\n\r\nTone\r\nWarm and professional HR support tone. Direct and clear. No fluff.\r\n\r\nStructure\r\n\r\nInclude a greeting at the top.\r\nFormat key items with &lt;strong&gt;.\r\nIf the text contains multiple steps or items, use a bullet list.\r\n\r\nEnd with this exact closing block:\r\n&lt;br&gt;Thank you,&lt;br&gt;\r\nAskHR&lt;br&gt;\r\nHuman Resources&lt;br&gt;\r\n\r\n&lt;br&gt;Note: This response was drafted with the help of AI to ensure a timely reply.&lt;br&gt;\r\n\r\n\r\nLinks\r\nConvert any URL into a clickable hyperlink.\r\nUse descriptive link text like \"HSA Bank COBRA Member Services\" or \"View the form\" instead of showing the raw URL.\r\nIf there is no obvious descriptive label, use \"View link\".\r\n\r\r\n\n "},{"type":"inputVariable","id":"Text_20input"},{"type":"literal","text":" \n"}],"definitions":{"inputs":[{"id":"Text_20input","text":"Text input","type":"text","quickTestValue":"No Knowledge Found I was not able to find approved information that directly addresses the information in the email about external webinar solicitation. I checked for information using these keywords: webinar, marketing, vendor. Regards, AskHR\n\nFolder: INBOX Category: NONE SubCategory: NONE"}],"formulas":[],"data":[],"output":{"formats":["text"]}},"modelParameters":{"modelType":"gpt-5-reasoning","gptParameters":{"temperature":1}},"settings":{"recordRetrievalLimit":170,"shouldPreserveRecordLinks":true,"runtime":null},"code":"","signature":"AQAAAK4AAADvu797Ikdlb2dyYXBoeSI6InVzIiwiRW52aXJvbm1lbnQiOiJwcm9kIiwiQ2x1c3RlcklkIjoiZXVzIiwiS2V5VmVyc2lvbiI6ImUxZGNhNDgzOTBkMDQwNDU5Y2U0NDAxNzA2MjhlOTg4IiwiU2lnbmF0dXJlVmVyc2lvbiI6InYxIiwiU2lnbmF0dXJlRGF0ZUJpbmFyeSI6NTI1MDczOTU0ODc5MTIxNDIyMH0gAAAAWCiGS1fbBt6kdime2n82haSkarzrmpcNnQodjQoyc34="}</msdyn_customconfiguration>
+          <msdyn_majoriterationnumber>44</msdyn_majoriterationnumber>
+          <msdyn_minoriterationnumber>0</msdyn_minoriterationnumber>
+          <msdyn_name>f55d0b5c-51a5-438e-93ce-46b6d0f884a3_1/30/2026 9:10:27 PM</msdyn_name>
+          <msdyn_modelrundataspecification>H4sIAAAAAAAACpWQPQvCMBRF/4q8OYOKOGSrHwUXC21xlWhTDbRJSF7AUvrfTayiGBfnc+/Ju+mh0PycKtMyPHBjhZJAZwR2UjvMlcKtRIEd0B42wuqGdXvWcqAABBJEI04OuQ245Dc8zqciFON4oJOREcg0+ndYA7RmjeUEyk6HUOF98gIDAVZVYsyslUTfjY1JFPkUo3Fv74pZvly87IP3Zw7/3ff7irDLR6MBtZDCXnPObPjQ71b6oJMnjur+xDucNKc2mAEAAA==</msdyn_modelrundataspecification>
+          <msdyn_type>190690001</msdyn_type>
+          <msdyn_aimodelid>{f55d0b5c-51a5-438e-93ce-46b6d0f884a3}</msdyn_aimodelid>
+          <msdyn_trainedmodelaiconfigurationpareid>{66f5c75d-7ad9-f011-8544-7ced8d2237f5}</msdyn_trainedmodelaiconfigurationpareid>
+          <statecode>2</statecode>
+          <statuscode>7</statuscode>
+          <IsCustomizable>1</IsCustomizable>
+          <msdyn_templateversion>1</msdyn_templateversion>
+        </AIConfiguration>
+        <AIConfiguration>
+          <msdyn_aiconfigurationid>{66f5c75d-7ad9-f011-8544-7ced8d2237f5}</msdyn_aiconfigurationid>
+          <msdyn_majoriterationnumber>1</msdyn_majoriterationnumber>
+          <msdyn_minoriterationnumber>0</msdyn_minoriterationnumber>
+          <msdyn_modeldata>ece506e7-26f5-4a74-a80b-1ad85b26216e</msdyn_modeldata>
+          <msdyn_name>Email Response Formatting_12/15/2025 5:53:24 AM</msdyn_name>
+          <msdyn_modelrundataspecification>
+        {
+          "schemaVersion": 2,
+          "input": {},
+          "output": {}
+        }
+      </msdyn_modelrundataspecification>
+          <msdyn_type>190690000</msdyn_type>
+          <msdyn_aimodelid>{f55d0b5c-51a5-438e-93ce-46b6d0f884a3}</msdyn_aimodelid>
+          <statecode>2</statecode>
+          <statuscode>6</statuscode>
+          <IsCustomizable>1</IsCustomizable>
+          <msdyn_templateversion>1</msdyn_templateversion>
+        </AIConfiguration>
+      </AIConfigurations>
+    </AIModel>
+    <AIModel>
+      <msdyn_aimodelid>{45332cdb-0610-47ab-8156-51e004cf6c8d}</msdyn_aimodelid>
+      <msdyn_name>HR Email Review And Analysis</msdyn_name>
+      <msdyn_templateid>{edfdb190-3791-45d8-9a6c-8f90a37c278a}</msdyn_templateid>
+      <statecode>1</statecode>
+      <statuscode>1</statuscode>
+      <IsCustomizable>1</IsCustomizable>
+      <msdyn_activerunconfigurationid>{0c3e08db-7f06-4606-afe8-b3aa337a7e01}</msdyn_activerunconfigurationid>
+      <AIConfigurations>
+        <AIConfiguration>
+          <msdyn_aiconfigurationid>{0c3e08db-7f06-4606-afe8-b3aa337a7e01}</msdyn_aiconfigurationid>
+          <msdyn_customconfiguration>{"version":"GptDynamicPrompt-2","prompt":[{"type":"inputVariable","id":"Email_20Payload"},{"type":"literal","text":" \n\rEmail Payload\r\nYou will be given an Outlook email object in JSON format.\r\nYour task is to extract, clean, and summarize it into a strict JSON structure for downstream automation and routing.\r\n\r\nNon negotiable requirements\r\nReturn ONLY the JSON object described below. No extra text.\r\nAll fields must always appear.\r\nUse \"\" for empty strings and [] for empty arrays.\r\nDo not invent values. If a value is not present in the payload, leave it blank.\r\nPrefer metadata fields over body text for addresses, timestamps, ids, and subject.\r\n\r\nPrimary goal\r\nCreate a compact, machine readable summary of the newest message only, plus minimal thread context, while preserving enough metadata for Power Automate and the downstream agent to draft replies and route the email.\r\n\r\n1. Multi email chain logic\r\nIf the body contains a reply or forward chain, isolate ONLY the most recent human written message at the top.\r\nOlder messages in the chain must not be included in summary, intent, action_items, keywords, urgency, sentiment, or raw_text.\r\nOlder messages must be compressed into exactly one sentence in previous_message_context.\r\n\r\n2. Parsing and cleaning\r\nExtract content from:\r\nBody (HTML or plain text)\r\nMetadata (sender, recipients, subject, timestamps, ids)\r\n\r\nClean the newest message text by removing:\r\nSignatures and contact blocks\r\nLegal disclaimers and confidentiality notices\r\nReply or forward headers (From, Sent, To, Cc, Subject)\r\nImages, banners, social icons, marketing blocks\r\nTracking text, unsubscribe text, boilerplate footers\r\nRepeated quoted content from prior messages\r\n\r\nraw_text must be plain text for the newest message only, with whitespace normalized.\r\nPreserve paragraph breaks in raw_text using \\n.\r\n\r\n3. Determine meaning from newest message only\r\nIdentify from the newest message:\r\nsummary as 2 to 3 sentences\r\nintent as one short sentence\r\naction_items as a list of tasks requested by the sender\r\nkeywords as 1 to 3 short terms that best anchor the topic\r\nurgency as high, medium, low, or \"\" if unclear\r\nsentiment as positive, neutral, or negative\r\n\r\nAction items rule\r\nOnly include action items that are explicitly requested by the sender or unambiguously implied by the sender’s message.\r\nDo not add troubleshooting steps, internal process steps, or recommendations that are not stated by the sender.\r\nIf the sender does not explicitly request any actions beyond a general request for help, return action_items as [].\r\n\r\nUrgency rule\r\nSet urgency only when the newest message contains an explicit timeframe, deadline, or business impact signal such as today, asap, urgent, blocked, payroll deadline, compliance deadline.\r\nIf no urgency signal exists, return \"\".\r\n\r\nKeyword rules\r\nReturn 1 to 3 keywords max.\r\nKeyword 1 must be the strongest anchor term, prefer a system name, product name, policy name, or HR process term present in the newest message.\r\nKeyword 2 and 3 are optional supporting terms present in the newest message.\r\nDo not include person names, email addresses, phone numbers, greetings, signatures, ticket numbers, dates, or random fragments.\r\nDo not include generic filler words such as help, assistance, question, request, issue, problem unless there are no better terms.\r\nDo not include commas or surrounding quotes. Keep keywords to one to three words.\r\n\r\n4. Automation metadata pass through\r\nThe output must include identifiers needed for downstream automation. These values must be copied from the input payload when available.\r\nDo not generate or transform identifiers.\r\nIf a field is a complex object in the payload, convert it to a compact string value using the email address if available, otherwise leave blank.\r\nsender_name must be taken from metadata only. Do not infer sender_name from the email body.\r\n\r\n5. Strict JSON output\r\nReturn strict JSON only using this schema. Do not add or remove fields.\r\n\r\n{\r\n  \"messageId\": \"\",\r\n  \"conversationId\": \"\",\r\n  \"internetMessageId\": \"\",\r\n  \"sender\": \"\",\r\n  \"sender_name\": \"\",\r\n  \"recipient\": \"\",\r\n  \"toRecipients\": \"\",\r\n  \"ccRecipients\": \"\",\r\n  \"replyTo\": \"\",\r\n  \"subject\": \"\",\r\n  \"receivedDate\": \"\",\r\n  \"hasAttachments\": \"\",\r\n  \"summary\": \"\",\r\n  \"intent\": \"\",\r\n  \"action_items\": [],\r\n  \"keywords\": [],\r\n  \"urgency\": \"\",\r\n  \"sentiment\": \"\",\r\n  \"previous_message_context\": \"\",\r\n  \"raw_text\": \"\"\r\n}\r\n\r\nField definitions\r\nmessageId: The Outlook message id for the email\r\nconversationId: The Outlook conversation id\r\ninternetMessageId: The RFC style internet message id if present\r\nsender: Sender email address from metadata for the newest message\r\nsender_name: Sender display name from metadata if present\r\nrecipient: Primary mailbox address the email was sent to, prefer the automation mailbox address when present\r\ntoRecipients: All To recipients as a single string\r\nccRecipients: All Cc recipients as a single string\r\nreplyTo: Reply to address if present, else \"\"\r\nsubject: Subject line from metadata\r\nreceivedDate: receivedDateTime or equivalent timestamp from metadata\r\nhasAttachments: \"true\" or \"false\" as a string, else \"\"\r\nsummary: 2 to 3 sentences describing the newest message only\r\nintent: One sentence describing what the sender wants the recipient to do\r\naction_items: Array of tasks requested by the sender, newest message only\r\nkeywords: Array of 1 to 3 keyword strings, newest message only\r\nurgency: \"high\", \"medium\", \"low\", or \"\"\r\nsentiment: \"positive\", \"neutral\", or \"negative\"\r\nprevious_message_context: Exactly one sentence summarizing older messages, or \"\"\r\nraw_text: Cleaned plain text of newest message only\nsender_name should prefer metadata, but if metadata is blank, allow extraction only from explicit self identification phrases in raw_text like “My name is …” or signature line, otherwise \"\".\r\n\n"}],"definitions":{"inputs":[{"id":"Email_20Payload","text":"Email Payload","type":"text","quickTestValue":"[{\"id\":\"AAMkADk4ZWI5ZjZmLTVlMWItNDM2MS1iN2M0LTU1ZGM3ZWNiMjkzMQBGAAAAAADsRrASQ87HRab3wKWrFjgaBwAfg--4RzRISbjTQ8YLh1UeAAAAAAEMAAAfg--4RzRISbjTQ8YLh1UeAAOwrfm2AAA=\",\"receivedDateTime\":\"2026-02-11T14:51:33+00:00\",\"hasAttachments\":false,\"internetMessageId\":\"&lt;SN4P221MB0778429994B3321798158E119B63A@SN4P221MB0778.NAMP221.PROD.OUTLOOK.COM&gt;\",\"subject\":\"New hire unable to access PTO management\",\"bodyPreview\":\"My name is Alex Porr, I'm a recent hire, in my second week of work. Hoping you can help me with a benefits issue.\\r\\nI was looking to put in a day of PTO later this month, but I'm having trouble getting to where I coordinate it. The option is not in UKG sho\",\"importance\":\"normal\",\"conversationId\":\"AAQkADk4ZWI5ZjZmLTVlMWItNDM2MS1iN2M0LTU1ZGM3ZWNiMjkzMQAQANBzY1mKmS5GrvuUvwtzphM=\",\"isRead\":false,\"isHtml\":true,\"body\":\"&lt;html&gt;&lt;head&gt;\\r\\n&lt;meta http-equiv=\\\"Content-Type\\\" content=\\\"text/html; charset=utf-8\\\"&gt;&lt;style type=\\\"text/css\\\" style=\\\"display:none\\\"&gt;\\r\\n&lt;!--\\r\\np\\r\\n\\t{margin-top:0;\\r\\n\\tmargin-bottom:0}\\r\\n--&gt;\\r\\n&lt;/style&gt;&lt;/head&gt;&lt;body dir=\\\"ltr\\\"&gt;&lt;div class=\\\"elementToProof\\\" style=\\\"margin-top:1em; margin-bottom:1em; font-family:Aptos,Aptos_EmbeddedFont,Aptos_MSFontService,Calibri,Helvetica,sans-serif; font-size:12pt; color:rgb(0,0,0)\\\"&gt;My name is Alex Porr, I'm a recent hire, in my second week of work. Hoping you can help me with a benefits issue.&lt;/div&gt;&lt;div class=\\\"elementToProof\\\" style=\\\"margin-top:1em; margin-bottom:1em; font-family:Aptos,Aptos_EmbeddedFont,Aptos_MSFontService,Calibri,Helvetica,sans-serif; font-size:12pt; color:rgb(0,0,0)\\\"&gt;I was looking to put in a day of PTO later this month, but I'm having trouble getting to where I coordinate it. The option is not in UKG shortcuts and when I go to the workforce link, it asks me to login but won't accept my colibri email and password. Hoping I can get guidance or help troubleshooting the issue.&lt;br&gt;&lt;br&gt;Thanks in advance.&lt;/div&gt;&lt;div class=\\\"elementToProof\\\" style=\\\"font-family:Aptos,Aptos_EmbeddedFont,Aptos_MSFontService,Calibri,Helvetica,sans-serif; font-size:12pt; color:rgb(0,0,0)\\\"&gt;&lt;br&gt;&lt;/div&gt;&lt;div class=\\\"elementToProof\\\" id=\\\"Signature\\\"&gt;&lt;div class=\\\"elementToProof\\\" style=\\\"font-family:Aptos,Aptos_EmbeddedFont,Aptos_MSFontService,Calibri,Helvetica,sans-serif; font-size:12pt; color:rgb(0,0,0)\\\"&gt;&lt;br&gt;&lt;/div&gt;&lt;table border=\\\"0\\\" cellpadding=\\\"0\\\" cellspacing=\\\"0\\\" id=\\\"x_table_0\\\" style=\\\"text-align:left; background-color:rgb(255,255,255); width:346.5pt; color:rgb(36,36,36); box-sizing:border-box; border-collapse:collapse; border-spacing:0px\\\"&gt;&lt;tbody&gt;&lt;tr&gt;&lt;td style=\\\"text-align:left; padding-right:7.5pt; vertical-align:top; width:65.25pt; height:113px\\\"&gt;&lt;p class=\\\"elementToProof\\\" style=\\\"text-align:left; margin:0.75pt; font-family:Aptos,sans-serif; font-size:12pt\\\"&gt;&lt;span style=\\\"font-family:Arial,sans-serif,serif,EmojiFont; font-size:11pt; color:blue\\\"&gt;&lt;a originalsrc=\\\"http://colibrigroup.com/\\\" rel=\\\"noopener noreferrer\\\" title=\\\"Original URL: http://colibrigroup.com/. Click or tap if you trust this link.\\\" target=\\\"_blank\\\" href=\\\"https://nam02.safelinks.protection.outlook.com/?url=http%3A%2F%2Fcolibrigroup.com%2F&amp;amp;data=05%7C02%7CAskHR%40colibrigroup.com%7C472f681c7d9a483ec5af08de697d0b8c%7C2dc6507f93b6402a8f75bb11f1a524a1%7C0%7C0%7C639064182937397939%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&amp;amp;sdata=4laOtjr%2BBQk9t55F7QZjgYN%2BYHKSkLsc74t2Qzd9g7U%3D&amp;amp;reserved=0\\\" originalsrc=\\\"http://colibrigroup.com/\\\" style=\\\"color:blue; margin:0px\\\"&gt;&lt;img height=\\\"43\\\" width=\\\"85\\\" id=\\\"x_x_x_Picture_x0020_2\\\" data-outlook-trace=\\\"F:1|T:2\\\" src=\\\"cid:image001.png@01DC8FC8.219A3E20\\\" style=\\\"width:85px; height:43px; min-width:auto; min-height:auto; margin:0px\\\"&gt;&lt;/a&gt;&lt;/span&gt;&lt;/p&gt;&lt;/td&gt;&lt;td style=\\\"text-align:left; vertical-align:top; width:273.75pt\\\"&gt;&lt;table border=\\\"0\\\" cellpadding=\\\"0\\\" cellspacing=\\\"0\\\" id=\\\"x_table_1\\\" style=\\\"text-align:left; width:273.75pt; box-sizing:border-box; border-collapse:collapse; border-spacing:0px\\\"&gt;&lt;tbody&gt;&lt;tr&gt;&lt;td style=\\\"text-align:left; vertical-align:top; width:365px; height:18px\\\"&gt;&lt;p class=\\\"elementToProof\\\" style=\\\"text-align:left; line-height:12pt; margin:0.75pt; font-family:Aptos,sans-serif; font-size:12pt\\\"&gt;&lt;span style=\\\"font-family:Arial,sans-serif,serif,EmojiFont; color:black\\\"&gt;Alexander Porr&lt;/span&gt;&lt;/p&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td style=\\\"text-align:left; padding-bottom:3pt; vertical-align:top; width:365px; height:40px\\\"&gt;&lt;p class=\\\"elementToProof\\\" style=\\\"text-align:left; line-height:12pt; margin:0.75pt; font-family:Aptos,sans-serif; font-size:12pt\\\"&gt;&lt;span style=\\\"font-family:Arial,sans-serif,serif,EmojiFont; font-size:9pt; color:rgb(50,50,50)\\\"&gt;Conversion Rate Optimization and Growth Specialist&lt;br&gt;&lt;b&gt;Colibri Group&lt;/b&gt;&lt;/span&gt;&lt;/p&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td style=\\\"text-align:left; vertical-align:top; width:365px; height:19px\\\"&gt;&lt;p class=\\\"elementToProof\\\" style=\\\"text-align:left; line-height:12pt; margin:0.75pt; font-family:Aptos,sans-serif; font-size:12pt\\\"&gt;&lt;span style=\\\"font-family:Arial,sans-serif,serif,EmojiFont; font-size:9pt; color:black\\\"&gt;&lt;b&gt;E:&lt;/b&gt;&lt;/span&gt;&lt;span style=\\\"font-family:Arial,sans-serif,serif,EmojiFont; font-size:9pt; color:rgb(50,50,50)\\\"&gt;&amp;nbsp;&lt;a title=\\\"mailto:Alex.Porr@colibrigroup.com\\\" href=\\\"mailto:Alex.Porr@colibrigroup.com\\\" style=\\\"margin-top:0px; margin-bottom:0px\\\"&gt;Alex.Porr@colibrigroup.com&lt;/a&gt;&lt;/span&gt;&lt;/p&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td style=\\\"text-align:left; padding-top:5.25pt; vertical-align:top\\\"&gt;&lt;div class=\\\"elementToProof\\\" style=\\\"text-align:left; font-family:Arial,sans-serif,serif,EmojiFont; font-size:14.6667px; color:rgb(0,0,255)\\\"&gt;&lt;span style=\\\"background-color:rgb(255,255,255)\\\"&gt;&lt;a title=\\\"https://www.linkedin.com/in/alexander-porr/\\\" href=\\\"https://nam02.safelinks.protection.outlook.com/?url=https%3A%2F%2Fwww.linkedin.com%2Fin%2Falexander-porr%2F&amp;amp;data=05%7C02%7CAskHR%40colibrigroup.com%7C472f681c7d9a483ec5af08de697d0b8c%7C2dc6507f93b6402a8f75bb11f1a524a1%7C0%7C0%7C639064182937435524%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&amp;amp;sdata=DWJ%2ByFXEQLxUlleyLaFav0MztgDFhU7SkQujMRlfgws%3D&amp;amp;reserved=0\\\" originalsrc=\\\"https://www.linkedin.com/in/alexander-porr/\\\" style=\\\"text-decoration:none\\\"&gt;&lt;img height=\\\"21\\\" width=\\\"21\\\" id=\\\"x_x_x_Picture_x0020_1_0\\\" alt=\\\"linkedin\\\" data-outlook-trace=\\\"F:1|T:2\\\" src=\\\"cid:image002.png@01DC8FC8.219A3E20\\\" style=\\\"width:16.2pt; height:16.2pt; max-width:648px; min-width:auto; min-height:auto; margin:0px\\\"&gt;&lt;/a&gt;&lt;/span&gt;&lt;/div&gt;&lt;/td&gt;&lt;/tr&gt;&lt;/tbody&gt;&lt;/table&gt;&lt;/td&gt;&lt;/tr&gt;&lt;/tbody&gt;&lt;/table&gt;&lt;div class=\\\"elementToProof\\\" style=\\\"font-family:Aptos,Aptos_EmbeddedFont,Aptos_MSFontService,Calibri,Helvetica,sans-serif; font-size:12pt; color:rgb(0,0,0)\\\"&gt;&lt;br&gt;&lt;/div&gt;&lt;/div&gt;&lt;/body&gt;&lt;/html&gt;\",\"from\":\"Alex.Porr@colibrigroup.com\",\"toRecipients\":\"AskHR@colibrigroup.com\",\"attachments\":[]}]"}],"formulas":[],"data":[],"output":{"formats":["json"],"jsonSchema":{"type":"object","properties":{"messageId":{"type":"string"},"conversationId":{"type":"string"},"internetMessageId":{"type":"string"},"sender":{"type":"string"},"sender_name":{"type":"string"},"recipient":{"type":"string"},"toRecipients":{"type":"string"},"ccRecipients":{"type":"string"},"replyTo":{"type":"string"},"subject":{"type":"string"},"receivedDate":{"type":"string"},"hasAttachments":{"type":"string"},"summary":{"type":"string"},"intent":{"type":"string"},"action_items":{"type":"array","items":{"type":"object","properties":{"item":{"type":"string"}},"required":["item"]}},"keywords":{"type":"array","items":{"type":"object","properties":{"item":{"type":"string"}},"required":["item"]}},"urgency":{"type":"string"},"sentiment":{"type":"string"},"previous_message_context":{"type":"string"},"raw_text":{"type":"string"}}},"jsonExamples":[{"messageId":"AAMkADk4ZWI5ZjZmLTVlMWItNDM2MS1iN2M0LTU1ZGM3ZWNiMjkzMQBGAAAAAADsRrASQ87HRab3wKWrFjgaBwAfg--4RzRISbjTQ8YLh1UeAAAAAAEMAAAfg--4RzRISbjTQ8YLh1UeAAOwrfm2AAA=","conversationId":"AAQkADk4ZWI5ZjZmLTVlMWItNDM2MS1iN2M0LTU1ZGM3ZWNiMjkzMQAQANBzY1mKmS5GrvuUvwtzphM=","internetMessageId":"&lt;SN4P221MB0778429994B3321798158E119B63A@SN4P221MB0778.NAMP221.PROD.OUTLOOK.COM&gt;","sender":"Alex.Porr@colibrigroup.com","sender_name":"Alex Porr","recipient":"AskHR@colibrigroup.com","toRecipients":"AskHR@colibrigroup.com","ccRecipients":"","replyTo":"","subject":"New hire unable to access PTO management","receivedDate":"2026-02-11T14:51:33+00:00","hasAttachments":"false","summary":"A new hire reports being unable to access PTO management in UKG. The UKG shortcuts option is missing, and the workforce link requests a login but does not accept their company email and password. They are asking for guidance or help troubleshooting access.","intent":"Request assistance to gain access and guidance for submitting PTO in UKG.","action_items":[{"item":"Provide guidance on how to access and submit PTO in UKG."},{"item":"Verify and enable the sender's UKG/Workforce access."},{"item":"Resolve the login issue with the sender's company credentials."}],"keywords":[{"item":"UKG"},{"item":"PTO"},{"item":"workforce"}],"urgency":"","sentiment":"positive","previous_message_context":"","raw_text":"My name is Alex Porr, I'm a recent hire, in my second week of work. Hoping you can help me with a benefits issue.\n\nI was looking to put in a day of PTO later this month, but I'm having trouble getting to where I coordinate it. The option is not in UKG shortcuts and when I go to the workforce link, it asks me to login but won't accept my colibri email and password. Hoping I can get guidance or help troubleshooting the issue.\n\nThanks in advance."}]}},"modelParameters":{"modelType":"gpt-5-reasoning","gptParameters":{"temperature":1}},"settings":{"recordRetrievalLimit":30,"shouldPreserveRecordLinks":null,"runtime":null},"code":""}</msdyn_customconfiguration>
+          <msdyn_majoriterationnumber>4</msdyn_majoriterationnumber>
+          <msdyn_minoriterationnumber>0</msdyn_minoriterationnumber>
+          <msdyn_name>45332cdb-0610-47ab-8156-51e004cf6c8d_2/11/2026 8:51:50 PM</msdyn_name>
+          <msdyn_modelrundataspecification>H4sIAAAAAAAACr1UTU8CMRD9K6TnPagxHrihQMJBMUC8bsbuANXddtPOohvDf7fdDxE6GL147Zv35s1H50MsS5RTYwugJ7ROGS2Gl4mY6bKihTE00aSoFsMPMVauzKF+gALFUIhEjIiseq4IXYAnBag8vbp4hDo3kMWMJmDQw4mYl+SzQS6Ga8gdJmJVlyFu6VX1RuwTAVmm2pg7ownfKRYdRSHfhclWB91bcHhz3avvvf68or9WybtYtYmjAtZKK7ddILjQ1lPWtEEHHczQnfcvqbKYtU6DRBc0f35BGXL+2nmBzsEGZ8xkDhBjQhq984sBoacc+QRnFJQfjNVI9+cdxCFcO1BnaGNy936Wkeomjqe1IMO1KFWpUDPjPkAMj8yih11MPUK5bsuf2Eco67nM65XhHLcA16OqXaW4Px3A9wbVDrMxENPYI5Rhb8H51QS5LfgqT3DWc1GAZba+B85sITfM7p07PzLsdKoIi8ZlFzCyFuq//LwgwOQNr1HW5i69Yv1mbPa/SSu7QS0Z6R7g/xepMCX2d3UQwyst7pSpXNpdntQfEf6yno3kthLeUl7lC+FK99V/AnV0+x4GBwAA</msdyn_modelrundataspecification>
+          <msdyn_type>190690001</msdyn_type>
+          <msdyn_aimodelid>{45332cdb-0610-47ab-8156-51e004cf6c8d}</msdyn_aimodelid>
+          <msdyn_trainedmodelaiconfigurationpareid>{82d7cabb-6407-f111-8406-6045bdd32fe8}</msdyn_trainedmodelaiconfigurationpareid>
+          <statecode>2</statecode>
+          <statuscode>7</statuscode>
+          <IsCustomizable>1</IsCustomizable>
+          <msdyn_templateversion>1</msdyn_templateversion>
+        </AIConfiguration>
+        <AIConfiguration>
+          <msdyn_aiconfigurationid>{82d7cabb-6407-f111-8406-6045bdd32fe8}</msdyn_aiconfigurationid>
+          <msdyn_majoriterationnumber>1</msdyn_majoriterationnumber>
+          <msdyn_minoriterationnumber>0</msdyn_minoriterationnumber>
+          <msdyn_modeldata>61f62281-4e7b-491b-891f-dfa4ea6388c4</msdyn_modeldata>
+          <msdyn_name>45332cdb-0610-47ab-8156-51e004cf6c8d_Training_2/11/2026 4:14:26 PM</msdyn_name>
+          <msdyn_modelrundataspecification>
+        {
+          "schemaVersion": 2,
+          "input": {},
+          "output": {}
+        }
+      </msdyn_modelrundataspecification>
+          <msdyn_type>190690000</msdyn_type>
+          <msdyn_aimodelid>{45332cdb-0610-47ab-8156-51e004cf6c8d}</msdyn_aimodelid>
+          <statecode>2</statecode>
+          <statuscode>6</statuscode>
+          <IsCustomizable>1</IsCustomizable>
+          <msdyn_templateversion>1</msdyn_templateversion>
+        </AIConfiguration>
+      </AIConfigurations>
+    </AIModel>
+  </AIModels>
+  <connectionreferences>
+    <connectionreference connectionreferencelogicalname="cr879_agent5BK6RB.cr._WdiKNl3">
+      <connectorid>/providers/Microsoft.PowerApps/apis/shared_sharepointonline</connectorid>
+      <iscustomizable>0</iscustomizable>
+      <promptingbehavior>0</promptingbehavior>
+      <statecode>0</statecode>
+      <statuscode>1</statuscode>
+    </connectionreference>
+    <connectionreference connectionreferencelogicalname="cr879_agent5BK6RB.shared_sharepointonline.82a74eceac0f4196967bea9441578b5d">
+      <connectionreferencedisplayname>cr879_agent5BK6RB.shared_sharepointonline.82a74eceac0f4196967bea9441578b5d</connectionreferencedisplayname>
+      <connectorid>/providers/Microsoft.PowerApps/apis/shared_sharepointonline</connectorid>
+      <iscustomizable>0</iscustomizable>
+      <promptingbehavior>0</promptingbehavior>
+      <statecode>0</statecode>
+      <statuscode>1</statuscode>
+    </connectionreference>
+    <connectionreference connectionreferencelogicalname="cr879_hrM365Agent.shared_office365.73cd37ed06014cc49a6603fe9a9d0082">
+      <connectionreferencedisplayname>cr879_hrM365Agent.shared_office365.73cd37ed06014cc49a6603fe9a9d0082</connectionreferencedisplayname>
+      <connectorid>/providers/Microsoft.PowerApps/apis/shared_office365</connectorid>
+      <iscustomizable>0</iscustomizable>
+      <promptingbehavior>0</promptingbehavior>
+      <statecode>0</statecode>
+      <statuscode>1</statuscode>
+    </connectionreference>
+    <connectionreference connectionreferencelogicalname="cr879_hrM365Agent.shared_office365.shared-office365-dd02a29a-9359-44ad-a64a-cc3e034df767">
+      <connectionreferencedisplayname>cr879_hrM365Agent.shared_office365.shared-office365-dd02a29a-9359-44ad-a64a-cc3e034df767</connectionreferencedisplayname>
+      <connectorid>/providers/Microsoft.PowerApps/apis/shared_office365</connectorid>
+      <iscustomizable>0</iscustomizable>
+      <promptingbehavior>0</promptingbehavior>
+      <statecode>0</statecode>
+      <statuscode>1</statuscode>
+    </connectionreference>
+    <connectionreference connectionreferencelogicalname="cr879_sharedmicrosoftcopilotstudio_37820">
+      <connectionreferencedisplayname>Microsoft Copilot Studio Cr2e586-37820</connectionreferencedisplayname>
+      <connectorid>/providers/Microsoft.PowerApps/apis/shared_microsoftcopilotstudio</connectorid>
+      <iscustomizable>1</iscustomizable>
+      <promptingbehavior>0</promptingbehavior>
+      <statecode>0</statecode>
+      <statuscode>1</statuscode>
+    </connectionreference>
+    <connectionreference connectionreferencelogicalname="new_sharedcommondataserviceforapps_4080e">
+      <connectionreferencedisplayname>Microsoft Dataverse</connectionreferencedisplayname>
+      <connectorid>/providers/Microsoft.PowerApps/apis/shared_commondataserviceforapps</connectorid>
+      <iscustomizable>1</iscustomizable>
+      <promptingbehavior>0</promptingbehavior>
+      <statecode>0</statecode>
+      <statuscode>1</statuscode>
+    </connectionreference>
+  </connectionreferences>
+  <Languages>
+    <Language>1033</Language>
+  </Languages>
+</ImportExportXml>

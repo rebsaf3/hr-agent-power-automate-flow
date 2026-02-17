@@ -1,0 +1,15 @@
+<botcomponent schemaname="mspva_88b9d4aa-e2ab-4387-883c-ec5c590d8164">
+  <category>Testing</category>
+  <componenttype>19</componenttype>
+  <description>An employee emailed about their final paycheck. What is the correct response?</description>
+  <iscustomizable>0</iscustomizable>
+  <name>An employee emailed about their final paycheck. What is the correct response?</name>
+  <parentbotcomponentid>
+    <schemaname>mspva_704df035-5e68-476a-9fe9-ac144b86426e</schemaname>
+  </parentbotcomponentid>
+  <parentbotid>
+    <schemaname>cr879_agent5BK6RB</schemaname>
+  </parentbotid>
+  <statecode>0</statecode>
+  <statuscode>1</statuscode>
+</botcomponent>
